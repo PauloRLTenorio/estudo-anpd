@@ -1,15 +1,17 @@
-// Conta Google e sincronização na nuvem. Tudo opcional: o site funciona inteiro sem login.
-// Só o dono (e-mail cadastrado em config/dono no Firestore) salva na nuvem. Outras contas veem um aviso com o WhatsApp.
+// Conta Google e sincronização na nuvem.
+// Leitura (aulas, mapas, leis) é aberta. Questões, cartões, testes e progresso são só para contas autorizadas pelo dono
+// (e-mail cadastrado em config/dono no Firestore). Outras contas veem um aviso com o WhatsApp do dono.
 import { CONFIG } from './config.js';
-import { get, mesclar, definirGancho } from './store.js';
+import { get, mesclar, definirGancho, permitirSalvar, limparProgresso, FLAG_CONTA } from './store.js';
 
-const FLAG = 'estudo-anpd:conta';
 let S = null;
-const estadoConta = { modo: 'anonimo', email: '', nome: '', foto: '' }; // anonimo | dono | negado
+const estadoConta = { modo: 'anonimo', email: '', nome: '', foto: '' }; // anonimo | verificando | dono | negado
 const ouvintes = new Set();
 export const conta = () => estadoConta;
+export const liberado = () => estadoConta.modo === 'dono';
 export const aoMudarConta = (fn) => { ouvintes.add(fn); return () => ouvintes.delete(fn); };
 const avisar = () => ouvintes.forEach((o) => o(estadoConta));
+export const linkWhatsApp = () => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.whatsappMensagem)}`;
 
 async function sdk() {
   if (S) return S;
@@ -55,44 +57,51 @@ async function puxar() {
 }
 
 async function aoUsuario(user, { interativo }) {
-  if (!user) { estadoConta.modo = 'anonimo'; estadoConta.email = ''; avisar(); return; }
+  if (!user) {
+    if (estadoConta.modo === 'dono') { permitirSalvar(false); limparProgresso(); }
+    estadoConta.modo = 'anonimo'; estadoConta.email = ''; avisar(); return;
+  }
   estadoConta.email = user.email || ''; estadoConta.nome = user.displayName || ''; estadoConta.foto = user.photoURL || '';
   try {
     if (await souDono()) {
-      estadoConta.modo = 'dono'; avisar();
+      permitirSalvar(true);
+      localStorage.setItem(FLAG_CONTA, '1');
       definirGancho(agendar);
       await puxar();
+      estadoConta.modo = 'dono'; avisar();
       agendar();
     } else {
       estadoConta.modo = 'negado'; avisar();
       await registrarTentativa(user);
       const s = await sdk(); await s.authM.signOut(s.auth);
-      localStorage.removeItem(FLAG);
-      if (interativo) mostrarNegado();
+      localStorage.removeItem(FLAG_CONTA); permitirSalvar(false);
+      estadoConta.modo = 'anonimo'; avisar();
+      if (interativo) document.dispatchEvent(new CustomEvent('estudo:negado', { detail: { zap: linkWhatsApp(), exibir: CONFIG.whatsappExibir, email: user.email || '' } }));
     }
-  } catch (e) { estadoConta.erro = e.code || e.message || 'erro'; avisar(); }
+  } catch (e) { estadoConta.erro = e.code || e.message || 'erro'; estadoConta.modo = 'anonimo'; avisar(); }
 }
 
-export async function iniciarConta() {
-  if (!localStorage.getItem(FLAG)) return;       // quem nunca entrou não carrega o Firebase
-  try { const s = await sdk(); s.authM.onAuthStateChanged(s.auth, (u) => aoUsuario(u, { interativo: false })); } catch (e) { /* sem rede: segue local */ }
+// Retorna quando a situação da conta estiver definida (ou após um tempo limite, se estiver sem rede).
+export function iniciarConta() {
+  if (!localStorage.getItem(FLAG_CONTA)) return Promise.resolve();
+  estadoConta.modo = 'verificando'; avisar();
+  return new Promise((resolve) => {
+    const fim = () => resolve();
+    const limite = setTimeout(() => { if (estadoConta.modo === 'verificando') { estadoConta.modo = 'anonimo'; avisar(); } fim(); }, 8000);
+    sdk().then((s) => s.authM.onAuthStateChanged(s.auth, async (u) => { await aoUsuario(u, { interativo: false }); clearTimeout(limite); fim(); }))
+      .catch(() => { clearTimeout(limite); estadoConta.modo = 'anonimo'; avisar(); fim(); });
+  });
 }
 
 export async function entrar() {
   const s = await sdk();
   const prov = new s.authM.GoogleAuthProvider(); prov.setCustomParameters({ prompt: 'select_account' });
   const r = await s.authM.signInWithPopup(s.auth, prov);
-  localStorage.setItem(FLAG, '1');
   await aoUsuario(r.user, { interativo: true });
 }
 
 export async function sair() {
   const s = await sdk(); await s.authM.signOut(s.auth);
-  localStorage.removeItem(FLAG); definirGancho(null);
+  localStorage.removeItem(FLAG_CONTA); definirGancho(null); permitirSalvar(false); limparProgresso();
   estadoConta.modo = 'anonimo'; estadoConta.email = ''; avisar();
-}
-
-export function mostrarNegado() {
-  const zap = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.whatsappMensagem)}`;
-  document.dispatchEvent(new CustomEvent('estudo:negado', { detail: { zap, exibir: CONFIG.whatsappExibir, email: estadoConta.email } }));
 }

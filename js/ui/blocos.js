@@ -3,6 +3,7 @@ import { esc, inline, extrairRefs } from '../refs.js';
 import { registrar } from '../respostas.js';
 import { contar } from '../store.js';
 import { toast } from './ferramentas.js';
+import { linkWhatsApp } from '../conta.js';
 
 const ROTULO_CAIXA = {
   prova: ['🎯', 'Cai na prova'], atencao: ['⚠️', 'Atenção'], dica: ['💡', 'Para memorizar'], exemplo: ['🧩', 'Exemplo'],
@@ -38,7 +39,7 @@ export function renderBloco(b, ctx = {}) {
 }
 
 // Liga a interatividade depois que o HTML entrou na página.
-export function ativar(raiz, { qmap = new Map(), lei = 'l15211' } = {}) {
+export function ativar(raiz, { qmap = new Map(), lei = 'l15211', bloqueado = false } = {}) {
   raiz.querySelectorAll('.caso .revelar').forEach((bt) => bt.addEventListener('click', () => {
     const resp = bt.parentElement.querySelector('.caso-resp'); const abrir = resp.hidden; resp.hidden = !abrir;
     bt.setAttribute('aria-expanded', String(abrir)); bt.textContent = abrir ? 'Esconder a análise' : 'Mostrar a análise';
@@ -48,6 +49,7 @@ export function ativar(raiz, { qmap = new Map(), lei = 'l15211' } = {}) {
     catch (e) { f.querySelector('.figura-corpo').innerHTML = '<p class="erro">Não consegui carregar a figura.</p>'; }
   });
   raiz.querySelectorAll('.teste').forEach((t) => {
+    if (bloqueado) { t.classList.add('bloqueado'); t.innerHTML = `<div class="caixa-tit"><span aria-hidden="true">🔒</span> Teste rápido <small>recurso de uso pessoal</small></div><p class="mini">Os testes rápidos, as questões e os cartões são restritos ao dono do site. <a href="${linkWhatsApp()}" target="_blank" rel="noopener noreferrer">Pedir acesso pelo WhatsApp</a>.</p>`; return; }
     const lista = t.querySelector('.teste-lista');
     (t.dataset.ids || '').split(',').filter(Boolean).forEach((id) => { const q = qmap.get(id); if (q) lista.appendChild(miniQuestao(q, lei)); });
     if (!lista.children.length) t.remove();

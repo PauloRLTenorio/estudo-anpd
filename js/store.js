@@ -1,9 +1,14 @@
-// Estado do estudo. Fica sempre no navegador (localStorage); se o dono estiver logado, também na nuvem (Firestore).
-const KEY = 'estudo-anpd:v1';
+// Estado do estudo.
+// Só quem tem permissão (o dono, logado) salva progresso: na nuvem e numa cópia local enquanto estiver logado.
+// Para qualquer outra pessoa NADA de progresso é guardado. Só as preferências de leitura (tema, tamanho da letra…) ficam no navegador.
+const KEY = 'estudo-anpd:v1';           // progresso (somente se o dono estiver logado)
+const KEY_AJ = 'estudo-anpd:ajustes';   // preferências de leitura (qualquer visitante)
+export const FLAG_CONTA = 'estudo-anpd:conta';
 
+const AJUSTES = () => ({ tema: 'auto', tam: 100, fonte: 'sistema', espaco: 'normal', passo: true, ouvirVel: 1, pontuacao: 'liquida', meta: 20, reduzir: false });
 const PADRAO = () => ({
   v: 1, u: 0,
-  ajustes: { tema: 'auto', tam: 100, fonte: 'sistema', espaco: 'normal', passo: true, ouvirVel: 1, pontuacao: 'liquida', meta: 20, reduzir: false },
+  ajustes: AJUSTES(),
   leituras: {},   // aulaId -> { passos: {n:true}, fim: ts, ultimo: n }
   respostas: {},  // qid -> { n, acertos, ok, r, t, ms, fav, nota, u, hist: [{t,r,ok,ms}] }
   cartoes: {},    // id -> { box, due, n, u }
@@ -11,29 +16,54 @@ const PADRAO = () => ({
   posicao: null,  // onde parou { rota, rotulo, t }
 });
 
+let podeSalvar = false;
 let estado = carregar();
 const ouvintes = new Set();
-let cancelarNuvem = null;
-let gancho = null; // função chamada após cada mudança (sincronização com a nuvem)
+let gancho = null; // sincronização com a nuvem
 
 function carregar() {
+  const e = PADRAO();
   try {
-    const bruto = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (bruto && bruto.v === 1) return { ...PADRAO(), ...bruto, ajustes: { ...PADRAO().ajustes, ...(bruto.ajustes || {}) } };
-  } catch (e) { /* estado corrompido: começa limpo */ }
-  return PADRAO();
+    const aj = JSON.parse(localStorage.getItem(KEY_AJ) || 'null');
+    if (aj) e.ajustes = { ...e.ajustes, ...aj };
+    else { const velho = JSON.parse(localStorage.getItem(KEY) || 'null'); if (velho && velho.ajustes) e.ajustes = { ...e.ajustes, ...velho.ajustes }; }
+    if (localStorage.getItem(FLAG_CONTA)) { // progresso só é lido se este navegador tem uma conta autorizada em uso
+      const bruto = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (bruto && bruto.v === 1) return { ...e, ...bruto, ajustes: e.ajustes };
+    }
+  } catch (err) { /* armazenamento corrompido ou bloqueado: começa limpo */ }
+  return e;
 }
-function salvarLocal() { try { localStorage.setItem(KEY, JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ } }
+
+function salvarLocal() {
+  try {
+    localStorage.setItem(KEY_AJ, JSON.stringify(estado.ajustes));
+    if (podeSalvar) localStorage.setItem(KEY, JSON.stringify(estado));
+  } catch (err) { /* cheio ou bloqueado */ }
+}
 
 export const get = () => estado;
 export const inscrever = (fn) => { ouvintes.add(fn); return () => ouvintes.delete(fn); };
 export const definirGancho = (fn) => { gancho = fn; };
+export const salvaProgresso = () => podeSalvar;
 
-export function mudar(fn, { silencioso = false } = {}) {
+export function permitirSalvar(v) { podeSalvar = !!v; }
+
+// apaga o progresso deste navegador (ao sair da conta); mantém só as preferências de leitura
+export function limparProgresso() {
+  const aj = estado.ajustes;
+  estado = PADRAO(); estado.ajustes = aj;
+  try { localStorage.removeItem(KEY); } catch (err) { /* ok */ }
+  ouvintes.forEach((o) => o(estado));
+}
+
+// mudar(fn): altera o estado. Sem permissão, só mudanças de preferência ({ ajuste: true }) são aceitas.
+export function mudar(fn, { silencioso = false, ajuste = false } = {}) {
+  if (!podeSalvar && !ajuste) return;
   fn(estado);
   estado.u = Date.now();
   salvarLocal();
-  if (gancho) gancho(estado);
+  if (gancho && podeSalvar) gancho(estado);
   if (!silencioso) ouvintes.forEach((o) => o(estado));
 }
 
@@ -63,8 +93,7 @@ export function mesclar(remoto) {
   });
 }
 
-export function zerarTudo() { estado = PADRAO(); salvarLocal(); ouvintes.forEach((o) => o(estado)); if (gancho) gancho(estado); }
-export function zerarRespostas(ids) { mudar((e) => { for (const id of ids) delete e.respostas[id]; }); }
+export function zerarTudo() { const aj = estado.ajustes; estado = PADRAO(); estado.ajustes = aj; salvarLocal(); ouvintes.forEach((o) => o(estado)); if (gancho && podeSalvar) gancho(estado); }
 
 // utilidades de estatística
 export function resumoQuestoes(qs, e = estado) {

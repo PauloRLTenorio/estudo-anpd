@@ -3,7 +3,8 @@ import { get, hoje, resumoQuestoes } from '../store.js';
 import { esc } from '../refs.js';
 import { vencidos } from './cartoes.js';
 import { statusAula } from './aulas.js';
-import { conta } from '../conta.js';
+import { conta, liberado } from '../conta.js';
+import { telaInicioVisitante } from './restrito.js';
 
 export function sequencia(e = get()) {
   let n = 0; const d = new Date();
@@ -19,6 +20,7 @@ function anel(valor, meta) {
 }
 
 export async function telaHoje(app) {
+  if (!liberado()) return telaInicioVisitante(app);
   const [ix, qs, cs] = await Promise.all([D.indice(), D.todasQuestoes(), D.todosCartoes()]);
   const e = get(); const d = e.dias[hoje()] || { q: 0, c: 0, p: 0, s: 0 };
   const feitosHoje = d.q + d.c + d.p; const meta = e.ajustes.meta || 20;

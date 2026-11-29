@@ -4,11 +4,14 @@ import { get, mudar, contar, definirPosicao } from '../store.js';
 import { esc, inline, texto } from '../refs.js';
 import { renderBlocos, ativar } from '../ui/blocos.js';
 import { lerEmVoz, pararVoz, ouvirDisponivel, toast } from '../ui/ferramentas.js';
+import { liberado } from '../conta.js';
+import { blocoAcesso, ligarAcesso } from './restrito.js';
 
 const minutos = (blocos) => Math.max(1, Math.round(JSON.stringify(blocos || []).replace(/[{}\[\]":,]|\\n/g, ' ').split(/\s+/).length / 190));
 
 export async function telaAula(app, [id, passoStr]) {
-  const [a, ix, qs] = await Promise.all([D.aula(id).catch(() => null), D.indice(), D.todasQuestoes()]);
+  const pode = liberado();
+  const [a, ix, qs] = await Promise.all([D.aula(id).catch(() => null), D.indice(), pode ? D.todasQuestoes() : Promise.resolve([])]);
   if (!a) { app.innerHTML = '<p class="vazio">Aula não encontrada. <a href="#/aulas">Ver aulas</a></p>'; return; }
   const qmap = new Map(qs.map((q) => [q.id, q]));
   const nPassos = a.passos.length; // o último "passo" é o fechamento
@@ -44,11 +47,11 @@ export async function telaAula(app, [id, passoStr]) {
       <ul class="checklist">${(r.checklist || a.em30 || []).map((c, i) => `<li><label><input type="checkbox" data-chk="${i}"> <span>${inline(typeof c === 'string' ? c : c.texto, ctx)}</span></label></li>`).join('')}</ul>
       ${r.caso ? renderBlocos([{ t: 'caso', ...r.caso }], ctx) : ''}
       <div class="acoes grande">
-        ${cartoesAula ? `<a class="btn" href="#/cartoes?aula=${esc(a.id)}">🗂 Revisar cartões desta aula</a>` : ''}
+        ${pode && cartoesAula ? `<a class="btn" href="#/cartoes?aula=${esc(a.id)}">🗂 Revisar cartões desta aula</a>` : ''}
         ${mapa ? `<a class="btn sec" href="#/mapa/${esc(mapa.id)}">🧠 Ver o mapa mental</a>` : ''}
-        <a class="btn sec" href="#/questoes?aula=${esc(a.id)}">✍️ Treinar questões desta aula</a>
+        ${pode ? `<a class="btn sec" href="#/questoes?aula=${esc(a.id)}">✍️ Treinar questões desta aula</a>` : ''}
       </div>
-      <div class="acoes grande"><button class="btn ok" id="concluir" type="button">✔ Marcar aula como concluída</button></div>
+      ${pode ? '<div class="acoes grande"><button class="btn ok" id="concluir" type="button">✔ Marcar aula como concluída</button></div>' : `<section class="card aviso-conta"><strong>🔒 Cartões, questões e acompanhamento do progresso são restritos.</strong> Nada é guardado neste navegador. Para usar, peça acesso ao dono pelo WhatsApp e entre com o Google.${blocoAcesso()}</section>`}
       ${(a.fontes || []).length ? `<div class="fontes"><strong>Fontes desta aula</strong><ul>${a.fontes.map((f) => `<li>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.rotulo)} ↗</a>` : esc(f.rotulo)}</li>`).join('')}</ul></div>` : ''}`;
   }
 
@@ -75,7 +78,7 @@ export async function telaAula(app, [id, passoStr]) {
           ${passo < total - 1 ? `<a class="btn" id="prox" href="#/aula/${esc(a.id)}/${passo + 1}">Próximo bloco →</a>` : (pos < irmas.length - 1 ? `<a class="btn" href="#/aula/${esc(irmas[pos + 1].id)}/0">Próxima aula →</a>` : '<span></span>')}
         </div>
       </article>`;
-    ativar(app, { qmap, lei: ctx.lei });
+    ativar(app, { qmap, lei: ctx.lei, bloqueado: !pode });
     marcar(passo);
     app.querySelector('#prox')?.addEventListener('click', () => marcar(passo));
     app.querySelector('#verTudo')?.addEventListener('click', () => { mudar((e) => { e.ajustes.passo = false; }); location.hash = `#/aula/${a.id}`; });
@@ -93,7 +96,7 @@ export async function telaAula(app, [id, passoStr]) {
         <div class="ferr-passo"><button class="btn sec peq" id="porPasso" type="button">Voltar ao modo bloco a bloco</button></div>
         ${Array.from({ length: total }, (_, n) => `<section class="card passo-corpo" id="p${n}">${corpoPasso(n)}</section>`).join('')}
       </article>`;
-    ativar(app, { qmap, lei: ctx.lei });
+    ativar(app, { qmap, lei: ctx.lei, bloqueado: !pode });
     app.querySelector('#porPasso').onclick = () => { mudar((e) => { e.ajustes.passo = true; }); location.hash = `#/aula/${a.id}/0`; };
     for (let n = 0; n < total; n++) marcar(n);
   }
@@ -108,5 +111,6 @@ export async function telaAula(app, [id, passoStr]) {
       if (!jaFim) toast('Aula concluída! Agora vale revisar os cartões e treinar as questões.', 4500);
     });
   }
+  ligarAcesso(app);
   app.querySelectorAll('[data-chk]').forEach((c) => c.addEventListener('change', () => c.closest('li').classList.toggle('ok', c.checked)));
 }

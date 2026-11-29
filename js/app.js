@@ -4,7 +4,8 @@ import { iniciarLeis } from './dados.js';
 import { esc, parseHashRota } from './util.js';
 import { iniciarGaveta } from './ui/gaveta.js';
 import { iniciarPomodoro, iniciarTempoAtivo, pararVoz, toast } from './ui/ferramentas.js';
-import { iniciarConta, entrar, sair, conta, aoMudarConta } from './conta.js';
+import { iniciarConta, entrar, sair, conta, aoMudarConta, liberado } from './conta.js';
+import { telaRestrita } from './views/restrito.js';
 import { telaHoje } from './views/home.js';
 import { telaAulas } from './views/aulas.js';
 import { telaAula } from './views/aula.js';
@@ -15,6 +16,7 @@ import { telaLeis } from './views/leis.js';
 import { telaProgresso } from './views/progresso.js';
 
 const app = document.getElementById('conteudo');
+const RESTRITAS = new Set(['questoes', 'cartoes', 'progresso']);
 const ROTAS = { '': telaHoje, aulas: telaAulas, aula: telaAula, mapa: telaMapa, cartoes: telaCartoes, questoes: telaQuestoes, lei: telaLeis, leis: telaLeis, progresso: telaProgresso };
 
 function aplicarAjustes() {
@@ -29,7 +31,7 @@ async function rotear() {
   document.onkeydown = null; pararVoz();
   document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('ativo', a.dataset.rota === (rota || 'hoje') || (rota === 'lei' && a.dataset.rota === 'leis') || (rota === 'mapa' && a.dataset.rota === 'aulas') || (rota === 'aula' && a.dataset.rota === 'aulas')));
   app.innerHTML = '<p class="carregando">Carregando…</p>';
-  try { await (ROTAS[rota] || telaHoje)(app, partes.slice(1), q); }
+  try { if (RESTRITAS.has(rota) && !liberado()) telaRestrita(app, rota); else await (ROTAS[rota] || telaHoje)(app, partes.slice(1), q); }
   catch (e) { console.error(e); app.innerHTML = `<p class="erro">Algo deu errado ao abrir esta página (${esc(e.message || 'erro')}). <a href="#/">Voltar ao início</a></p>`; }
   window.scrollTo(0, 0); app.focus({ preventScroll: true });
 }
@@ -45,6 +47,7 @@ function abrirModal(html) {
   return fechar;
 }
 
+const aj = (fn) => mudar(fn, { ajuste: true });
 function ajustes() {
   const a = get().ajustes;
   const opc = (nome, v, t) => `<label class="seg-op"><input type="radio" name="${nome}" value="${v}" ${String(a[nome]) === String(v) ? 'checked' : ''}><span>${t}</span></label>`;
@@ -60,47 +63,48 @@ function ajustes() {
     <label class="chk"><input type="checkbox" id="reduzir" ${a.reduzir ? 'checked' : ''}> Reduzir animações</label>
     <div class="acoes"><button class="btn" id="ok" type="button">Pronto</button></div>`);
   const m = document.getElementById('modal');
-  m.querySelectorAll('input[type=radio]').forEach((r) => r.addEventListener('change', () => { mudar((s) => { s.ajustes[r.name] = r.name === 'passo' ? r.value === 'true' : r.value; }); aplicarAjustes(); }));
-  m.querySelector('#tam').oninput = (ev) => { m.querySelector('#tamOut').textContent = ev.target.value + '%'; mudar((s) => { s.ajustes.tam = +ev.target.value; }); aplicarAjustes(); };
-  m.querySelector('#meta').oninput = (ev) => { m.querySelector('#metaOut').textContent = ev.target.value; mudar((s) => { s.ajustes.meta = +ev.target.value; }); };
-  m.querySelector('#vel').oninput = (ev) => { m.querySelector('#velOut').textContent = ev.target.value + '×'; mudar((s) => { s.ajustes.ouvirVel = +ev.target.value; }); };
-  m.querySelector('#reduzir').onchange = (ev) => { mudar((s) => { s.ajustes.reduzir = ev.target.checked; }); aplicarAjustes(); };
+  m.querySelectorAll('input[type=radio]').forEach((r) => r.addEventListener('change', () => { aj((s) => { s.ajustes[r.name] = r.name === 'passo' ? r.value === 'true' : r.value; }); aplicarAjustes(); }));
+  m.querySelector('#tam').oninput = (ev) => { m.querySelector('#tamOut').textContent = ev.target.value + '%'; aj((s) => { s.ajustes.tam = +ev.target.value; }); aplicarAjustes(); };
+  m.querySelector('#meta').oninput = (ev) => { m.querySelector('#metaOut').textContent = ev.target.value; aj((s) => { s.ajustes.meta = +ev.target.value; }); };
+  m.querySelector('#vel').oninput = (ev) => { m.querySelector('#velOut').textContent = ev.target.value + '×'; aj((s) => { s.ajustes.ouvirVel = +ev.target.value; }); };
+  m.querySelector('#reduzir').onchange = (ev) => { aj((s) => { s.ajustes.reduzir = ev.target.checked; }); aplicarAjustes(); };
   m.querySelector('#ok').onclick = fechar;
 }
 
 // ---------- conta ----------
 function pintarConta() {
   const c = conta(); const b = document.getElementById('btnConta');
+  document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('bloq', RESTRITAS.has(a.dataset.rota) && !liberado()));
   if (c.modo === 'dono') { b.textContent = '☁ ' + (c.nome || 'Conta').split(' ')[0]; b.title = 'Progresso salvo na nuvem. Clique para sair.'; b.dataset.modo = 'dono'; }
   else { b.textContent = 'Entrar'; b.title = 'Entrar com o Google para salvar o progresso na nuvem'; b.dataset.modo = 'anonimo'; }
 }
 document.getElementById('btnConta').addEventListener('click', async () => {
   const c = conta();
   if (c.modo === 'dono') { if (confirm('Sair da conta? Seu progresso continua salvo neste navegador.')) { await sair(); toast('Você saiu.'); } return; }
-  abrirModal(`<h2>Salvar na nuvem</h2><p>Você pode estudar <strong>sem entrar</strong>: o progresso fica neste navegador.</p>
-    <p>Entrar com o Google serve para <strong>guardar o progresso na nuvem</strong> e abrir em outro aparelho. Esse recurso é restrito: só contas autorizadas pelo dono do site salvam na nuvem. Se a sua conta não tiver permissão, você verá como pedir.</p>
+  abrirModal(`<h2>Entrar com o Google</h2><p>Questões, cartões, testes rápidos e progresso são <strong>de uso pessoal do dono do site</strong>. Nada do seu progresso é guardado neste navegador.</p>
+    <p>Se o dono já liberou o seu e-mail, entre com essa conta. Se ainda não, entre assim mesmo: o site mostra como pedir acesso pelo WhatsApp.</p>
     <div class="acoes"><button class="btn-google" id="go" type="button">Entrar com o Google</button></div>`);
   document.getElementById('go').onclick = async () => {
     document.getElementById('go').textContent = 'Abrindo o Google…';
-    try { await entrar(); if (conta().modo === 'dono') { document.getElementById('modal').hidden = true; document.getElementById('modalFundo').hidden = true; toast('Conectado! Progresso sincronizado.'); } else if (conta().modo !== 'negado') { document.getElementById('modal').hidden = true; document.getElementById('modalFundo').hidden = true; } }
+    try { await entrar(); if (conta().modo === 'dono') { document.getElementById('modal').hidden = true; document.getElementById('modalFundo').hidden = true; toast('Conectado! Progresso sincronizado.'); } }
     catch (e) { const cancelou = e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request'); document.getElementById('go').textContent = 'Entrar com o Google'; if (!cancelou) toast('Não foi possível entrar agora. Se estiver no navegador de um aplicativo (Instagram, WhatsApp), abra no Chrome ou no Safari.', 6000); }
   };
 });
 document.addEventListener('estudo:negado', (ev) => {
   const { zap, exibir, email } = ev.detail;
   abrirModal(`<h2>Quase lá: falta permissão</h2>
-    <p>A conta${email ? ` <strong>${esc(email)}</strong>` : ''} entrou, mas <strong>não tem permissão para salvar o progresso na nuvem</strong>.</p>
-    <p>Você continua podendo ler as aulas e treinar as questões; o progresso fica só neste navegador.</p>
-    <p>Para pedir permissão, fale com o responsável pelo WhatsApp:</p>
+    <p>A conta${email ? ` <strong>${esc(email)}</strong>` : ''} entrou, mas <strong>não tem permissão para usar questões, cartões e progresso</strong>. Este é um site de uso pessoal e nada do seu progresso é guardado neste navegador.</p>
+    <p>As aulas, os mapas mentais e as leis continuam abertos para leitura. Para pedir permissão, <strong>fale com o responsável pelo WhatsApp</strong>:</p>
     <div class="acoes"><a class="btn" href="${esc(zap)}" target="_blank" rel="noopener noreferrer">💬 WhatsApp ${esc(exibir)}</a></div>
     <p class="mini">Esta tentativa de acesso foi registrada (nome e e-mail da conta).</p>`);
 });
-aoMudarConta(pintarConta);
+let modoAnterior = conta().modo;
+aoMudarConta(() => { pintarConta(); if (conta().modo !== modoAnterior) { const antes = modoAnterior; modoAnterior = conta().modo; if (conta().modo === 'dono' || antes === 'dono') rotear(); } });
 
 // ---------- início ----------
 document.getElementById('btnAjustes').addEventListener('click', ajustes);
 window.addEventListener('hashchange', rotear);
 aplicarAjustes(); pintarConta();
 iniciarGaveta(); iniciarPomodoro(); iniciarTempoAtivo();
-iniciarLeis().then(() => { rotear(); iniciarConta(); }).catch(() => { rotear(); });
+iniciarLeis().then(() => iniciarConta()).catch(() => {}).then(() => { pintarConta(); rotear(); });
 inscrever(aplicarAjustes);

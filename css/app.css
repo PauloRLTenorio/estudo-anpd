@@ -214,3 +214,7 @@ blockquote.lei{font-family:Georgia,serif;border-left:3px solid var(--linha);marg
 .rodape{max-width:860px;margin:0 auto;padding:6px 16px 28px;color:var(--suave);font-size:.8rem;text-align:center}
 @media (max-width:620px){.rodape{padding-bottom:110px}}
 @media print{.rodape{display:none}}
+
+.menu a.bloq::after{content:" 🔒";font-size:.78em}
+.card.bloq{opacity:.75}.teste.bloqueado{border-style:dashed;border-color:var(--suave)}
+.restrito{max-width:640px;margin:20px auto}

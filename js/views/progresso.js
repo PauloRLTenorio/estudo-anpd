@@ -25,7 +25,7 @@ export async function telaProgresso(app) {
     </div>
     <div class="card"><h3>Por aula</h3><table class="tab-assunto"><thead><tr><th>Aula</th><th>Leitura</th><th>Questões</th><th>Acertos</th></tr></thead><tbody>
       ${porAula.map(({ a, total, resolvidas, acertos, fim }) => `<tr><td><a href="#/aula/${esc(a.id)}">${esc(a.titulo)}</a></td><td>${fim ? '✔ concluída' : (e.leituras[a.id] ? 'em andamento' : '—')}</td><td>${resolvidas}/${total}</td><td><div class="barra peq"><i style="width:${pct(acertos, resolvidas)}%"></i></div> ${resolvidas ? pct(acertos, resolvidas) + '%' : '—'}</td></tr>`).join('')}</tbody></table></div>
-    <div class="card"><h3>Seus dados</h3><p class="mini">O progresso fica neste navegador${''} e, se você entrou com permissão, também na nuvem.</p>
+    <div class="card"><h3>Seus dados</h3><p class="mini">Seu progresso fica salvo na nuvem. Enquanto você estiver logado, há uma cópia neste navegador, apagada ao sair.</p>
       <div class="acoes"><button class="btn sec" id="baixar" type="button">⬇ Baixar cópia (JSON)</button><button class="btn sec" id="zerar" type="button">Zerar tudo</button></div></div>`;
   app.querySelector('#baixar').onclick = () => { const b = new Blob([JSON.stringify(get(), null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'estudo-anpd-progresso.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
   app.querySelector('#zerar').onclick = () => { if (confirm('Zerar TODO o progresso (aulas, cartões, questões, anotações)? Isso não pode ser desfeito.')) { zerarTudo(); toast('Progresso zerado.'); location.hash = '#/'; } };
