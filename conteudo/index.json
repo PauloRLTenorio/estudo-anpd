@@ -1,0 +1,81 @@
+{
+ "versao": "2026-11-29",
+ "modulos": [
+  {
+   "id": "eca-digital",
+   "ordem": 1,
+   "titulo": "ECA Digital (Lei 15.211/2025)",
+   "descricao": "Proteção de crianças e adolescentes em ambientes digitais: a lei, os decretos que a regulamentam e o papel da ANPD."
+  }
+ ],
+ "aulas": [
+  {
+   "id": "eca-1-visao-geral",
+   "modulo": "eca-digital",
+   "ordem": 1,
+   "titulo": "1. Visão geral: o que é, a quem se aplica e quem fiscaliza",
+   "tempo": 18,
+   "lei": "l15211",
+   "passos": 5,
+   "resumo": "A lei em uma página: objetivo, vigência, alcance (arts. 1º e 2º), princípios (arts. 3º e 4º) e a autoridade responsável. É a base para entender todas as outras aulas."
+  },
+  {
+   "id": "eca-2-deveres-gerais",
+   "modulo": "eca-digital",
+   "ordem": 2,
+   "titulo": "2. Deveres gerais dos fornecedores: prevenção, privacidade por padrão e design seguro",
+   "tempo": 19,
+   "lei": "l15211",
+   "passos": 5,
+   "resumo": "Arts. 5º a 8º da lei e arts. 9º a 11 do Decreto 12.880/2026: os riscos que devem ser prevenidos, o modelo ‘mais protetivo por padrão’, o combate ao uso compulsivo e as regras para inteligência artificial conversacional."
+  },
+  {
+   "id": "eca-3-idade-e-conteudo",
+   "modulo": "eca-digital",
+   "ordem": 3,
+   "titulo": "3. Conteúdo impróprio ou proibido, aferição de idade e papel das lojas de aplicativos",
+   "tempo": 20,
+   "lei": "l15211",
+   "passos": 5,
+   "resumo": "Arts. 9º a 15 da lei e os dispositivos do Decreto 12.880/2026 que os detalham. Diferencie ‘impróprio’ de ‘proibido’, aferição de verificação de idade, e entenda o ‘sinal de idade’ fornecido por lojas de aplicativos e sistemas operacionais."
+  },
+  {
+   "id": "eca-4-supervisao-jogos-publicidade",
+   "modulo": "eca-digital",
+   "ordem": 4,
+   "titulo": "4. Supervisão parental, monitoramento infantil, jogos, publicidade e redes sociais",
+   "tempo": 21,
+   "lei": "l15211",
+   "passos": 5,
+   "resumo": "Arts. 16 a 26 da lei e dispositivos correlatos do Decreto 12.880/2026: as ferramentas que os pais precisam ter, o fim das caixas de recompensa, as vedações à publicidade baseada em perfilamento e as regras para contas de até 16 anos."
+  },
+  {
+   "id": "eca-5-violacoes-governanca-sancoes",
+   "modulo": "eca-digital",
+   "ordem": 5,
+   "titulo": "5. Violações graves, denúncia, transparência, governança e sanções",
+   "tempo": 22,
+   "lei": "l15211",
+   "passos": 7,
+   "resumo": "Arts. 27 a 41-A da lei e os decretos 12.622/2025 e 12.880/2026: o que deve ser removido e comunicado, como funciona a denúncia sem ordem judicial, os relatórios de transparência, quem fiscaliza e quais as penalidades (com valores)."
+  },
+  {
+   "id": "eca-6-revisao-e-comparacoes",
+   "modulo": "eca-digital",
+   "ordem": 6,
+   "titulo": "6. Revisão: números, quem faz o quê e comparação com LGPD, ECA, CDC e Marco Civil",
+   "tempo": 16,
+   "lei": "l15211",
+   "passos": 4,
+   "resumo": "Aula de fechamento para revisar antes das questões: os números que mais caem, o quadro de competências de cada órgão e o mapa de ligações do ECA Digital com as outras leis."
+  }
+ ],
+ "mapas": [
+  {
+   "id": "eca-mapa-geral",
+   "modulo": "eca-digital",
+   "aula": null,
+   "titulo": "Mapa mental: ECA Digital (Lei 15.211/2025)"
+  }
+ ]
+}

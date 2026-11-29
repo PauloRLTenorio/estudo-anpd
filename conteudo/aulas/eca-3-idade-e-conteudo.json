@@ -1,0 +1,438 @@
+{
+ "id": "eca-3-idade-e-conteudo",
+ "modulo": "eca-digital",
+ "ordem": 3,
+ "titulo": "3. Conteúdo impróprio ou proibido, aferição de idade e papel das lojas de aplicativos",
+ "tempo": 20,
+ "lei": "l15211",
+ "resumo": "Arts. 9º a 15 da lei e os dispositivos do Decreto 12.880/2026 que os detalham. Diferencie ‘impróprio’ de ‘proibido’, aferição de verificação de idade, e entenda o ‘sinal de idade’ fornecido por lojas de aplicativos e sistemas operacionais.",
+ "em30": [
+  "Escada de gravidade: **adequado** → **impróprio/inadequado** (condições cumulativas) → **proibido** (verificação de idade e bloqueio).",
+  "Verificação de idade **a cada acesso**; **autodeclaração é vedada** nos casos do art. 9º, § 1º.",
+  "Lojas de apps e sistemas operacionais dão o **sinal de idade** (sem data de nascimento exata), mas o app mantém **mecanismos próprios**."
+ ],
+ "porqueANPD": "Aferir idade é tema de **TI e de privacidade ao mesmo tempo**: biometria, documentos e padrões de uso são dados pessoais. A ANPD precisa equilibrar **proteger a criança** e **não criar vigilância**. Por isso a lei exige minimização e finalidade única (art. 13) e proíbe regulamentação que gere vigilância massiva (art. 34, § 1º).",
+ "passos": [
+  {
+   "titulo": "Impróprio, inadequado ou proibido: a escada de gravidade",
+   "blocos": [
+    {
+     "t": "svg",
+     "arquivo": "escada-gravidade.svg",
+     "alt": "Escada de gravidade: adequado, impróprio ou inadequado, proibido",
+     "legenda": "Quanto maior o risco, mais forte a barreira exigida."
+    },
+    {
+     "t": "caixa",
+     "tipo": "analogia",
+     "titulo": "Pense assim",
+     "paragrafos": [
+      "Pense no **porteiro de uma casa noturna**: ele confere o documento **na entrada, toda vez**. Não basta o cliente dizer ‘sou maior de idade’ (isso seria a autodeclaração, vedada pelo art. 9º, § 1º)."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "A lei trabalha com uma **gradação**. O mais leve exige **adequação e segurança por padrão**. O mais grave exige **barrar o acesso** com verificação de idade."
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Categoria",
+      "Definição (Decreto 12.880, art. 2º)",
+      "Consequência"
+     ],
+     "linhas": [
+      [
+       "**Impróprio ou inadequado**",
+       "Pode apresentar risco à privacidade, à segurança, ao desenvolvimento psicossocial, à saúde mental e física e ao bem-estar, nos termos da **classificação indicativa**, quando aplicável.",
+       "Pode ser disponibilizado, mas **cumulativamente** com: classificação indicativa, segurança por padrão desde a concepção e **ferramentas efetivas de supervisão parental** (Decreto, art. 14)."
+      ],
+      [
+       "**Proibido**",
+       "Acesso, disponibilização, aquisição ou consumo **expressamente vedado** a crianças e adolescentes por determinação legal específica.",
+       "Exige **mecanismo eficaz de verificação de idade** e **impedimento efetivo** de acesso (Decreto, art. 15)."
+      ]
+     ]
+    },
+    {
+     "t": "lei",
+     "ref": "Art. 9º, caput",
+     "texto": "Os fornecedores de produtos ou serviços de tecnologia da informação que disponibilizarem conteúdo, produto ou serviço cuja oferta ou acesso seja impróprio, inadequado ou proibido para menores de 18 (dezoito) anos de idade deverão adotar medidas eficazes para impedir o seu acesso por crianças e adolescentes no âmbito de seus serviços e produtos."
+    },
+    {
+     "t": "p",
+     "texto": "O **§ 1º** é um dos mais cobráveis: para dar efetividade, os fornecedores devem adotar **mecanismos confiáveis de verificação de idade a cada acesso** do usuário ao conteúdo, produto ou serviço, **vedada a autodeclaração**."
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Três palavras: ‘cada acesso’ e ‘vedada autodeclaração’",
+     "paragrafos": [
+      "Quando a questão disser que basta o usuário **marcar que tem mais de 18 anos**, ou que a verificação é feita **uma única vez no cadastro**, desconfie. O art. 9º, § 1º, fala em verificação **a cada acesso** e **proíbe** a autodeclaração."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O **§ 2º** diz que são impróprios ou inadequados os produtos, serviços ou conteúdos que contenham **material pornográfico** ou quaisquer outros vedados pela legislação. O **§ 3º** manda os provedores que disponibilizam conteúdo pornográfico **impedir a criação de contas ou perfis por crianças e adolescentes**."
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-3-01",
+      "q-eca-3-02",
+      "q-eca-3-03"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "O que é considerado ‘proibido’ (Decreto 12.880, arts. 15 a 19)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O decreto detalha a categoria ‘proibido’. O fornecedor que disponibilize conteúdo, produto ou serviço proibido para crianças e adolescentes deve **implementar mecanismos eficazes de verificação de idade** e **impedir efetivamente** o acesso, a fruição ou o consumo. O **art. 15, § 1º**, relaciona **onze** categorias proibidas:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Inciso",
+      "Conteúdo, produto ou serviço proibido"
+     ],
+     "linhas": [
+      [
+       "I",
+       "**Armas, munições e explosivos**"
+      ],
+      [
+       "II",
+       "**Bebidas alcoólicas**"
+      ],
+      [
+       "III",
+       "**Produtos fumígenos**, derivados ou não do tabaco, incluindo dispositivos eletrônicos para fumar (DEF)"
+      ],
+      [
+       "IV",
+       "Produtos cujos componentes possam causar **dependência física ou psíquica**, ainda que por utilização indevida"
+      ],
+      [
+       "V",
+       "**Fogos de estampido e de artifício** (exceto os de potencial reduzido, incapazes de provocar dano físico)"
+      ],
+      [
+       "VI",
+       "**Jogos de azar, apostas, loterias** e equivalentes"
+      ],
+      [
+       "VII",
+       "**Caixas de recompensa (loot boxes)**"
+      ],
+      [
+       "VIII",
+       "**Conteúdo pornográfico**"
+      ],
+      [
+       "IX",
+       "**Serviços de acompanhantes**"
+      ],
+      [
+       "X",
+       "Serviços ou aplicações com finalidade precípua de **marcar encontros ou iniciar relacionamentos de cunho sexual**"
+      ],
+      [
+       "XI",
+       "Quaisquer outros produtos ou serviços com **vedação legal** ou que venham a ser vedados por lei"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "E o **§ 2º**: o fornecedor dos itens **VI a X** (jogos de azar e afins, loot boxes, pornografia, acompanhantes e encontros sexuais) deve **vedar a criação de contas e perfis por crianças e adolescentes** e **identificar e remover** as contas e perfis eventualmente criados por eles."
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Como decorar os 11 incisos",
+     "paragrafos": [
+      "Divida em três grupos: **produtos físicos regulados** (I a V: armas, álcool, fumo, dependência, fogos), **jogos e apostas** (VI e VII) e **sexual** (VIII a X). O XI é a cláusula aberta. A banca costuma incluir um item que **não** está na lista, ou omitir um que está."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Pornografia (arts. 16 e 17)"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "O conteúdo é considerado pornográfico considerando **finalidade, funcionalidade ou modelo de negócio** que envolva vídeo ou imagem **sexualmente explícito** ou exibição de nudez com **conotação ou finalidade sexual**.",
+      "Quem disponibiliza conteúdo pornográfico, próprio ou de terceiros, deve ter **mecanismos próprios** de verificação de idade, **inclusive para prévias, imagens, títulos ou legendas**.",
+      "Há uma **salvaguarda da liberdade de expressão** (art. 16, § 2º): **não** é pornográfico o conteúdo inserido em contexto de (I) obra audiovisual educativa, artística, informativa ou jornalística, com condições; (II) educação para a saúde, inclusive mental, ou prevenção de violência; (III) livro ou audiolivro educativo, artístico ou informativo, **sem imagens ou vídeos**; e (IV) reprodução de **música ou conteúdo em áudio**.",
+      "A **ANPD pode determinar enquadramento diverso** a qualquer tempo, com base na natureza preponderante ou nos efeitos práticos do produto (§ 3º).",
+      "**Equipara-se a pornográfico** a interação com sistemas que permitam **diálogos, produção ou troca de vídeos e imagens**, de forma **artificial ou automatizada**, de teor sexualmente explícito, nudez com conotação ou finalidade sexual ou contexto erótico (§ 4º). É o caso de chatbots e geradores de imagem de teor sexual.",
+      "Se quem acessa **não está cadastrado**, **não teve a idade verificada** ou a conta é operada por criança ou adolescente, o serviço deve **ocultar, desfocar ou não exibir, por padrão**, o conteúdo pornográfico, **ou exigir verificação de idade para desbloqueio, vedada a mera autodeclaração** (art. 17)."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Compra e venda de produtos proibidos (art. 18)"
+    },
+    {
+     "t": "p",
+     "texto": "Quem oferta ou **intermedeia a compra e venda** de produtos e serviços proibidos deve implementar verificação de idade **no cadastro**, com **bloqueio por padrão** da aquisição por crianças e adolescentes (sem desbloqueio por autodeclaração), **ou na aquisição**, impedindo a conclusão da operação. Para usuário **não cadastrado**, aplica-se o bloqueio **no momento da compra**."
+    },
+    {
+     "t": "h3",
+     "texto": "Redes sociais (art. 19)"
+    },
+    {
+     "t": "p",
+     "texto": "A rede social que disponibilize conteúdo, produto ou serviço proibido deve escolher **entre duas saídas**:"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "**criar versões sem** esse conteúdo (ou sem a publicidade relacionada), caso em que **fica dispensada a verificação de idade**; **ou**",
+      "adotar **mecanismos efetivos de verificação de idade**, nos termos da ANPD, **vedada a autodeclaração**."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O § 2º permite que a **ANPD, a qualquer tempo, determine enquadramento diverso** sobre o que é ‘rede social’, sem prejuízo da avaliação do próprio fornecedor."
+    },
+    {
+     "t": "h3",
+     "texto": "Outros dispositivos para ficar de olho"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 21**: lojas de aplicações e sistemas operacionais devem **impedir** a disponibilização de produtos que promovam ou viabilizem acesso a **loterias e apostas de quota fixa não autorizadas** e aqueles que **não apresentem soluções de verificação de idade**.",
+      "**Art. 22**: **serviços com controle editorial**, de conteúdos protegidos por direitos autorais previamente licenciados e de conteúdo musical ou literário são **dispensados de aferição de idade**, desde que ofereçam **contas ou perfis infantis** com conteúdo adequado e implementem **supervisão parental** e sistemas de bloqueio ou restrição. Os provedores de conteúdo **jornalístico e esportivo** não sujeito à classificação indicativa e com controle editorial também são dispensados (parágrafo único).",
+      "**Art. 23**: jogos com **caixas de recompensa** devem verificar a idade de modo a impedir acesso a essa funcionalidade, **ou** oferecer versão **sem** caixas de recompensa (ou restringi-las totalmente por padrão), caso em que a verificação é dispensada. Veja mais na aula 4."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-3-11",
+      "q-eca-3-12",
+      "q-eca-3-10"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Aferição, verificação, sinal e autodeclaração: não confunda",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O Decreto 12.880 (art. 2º) separa quatro conceitos que a banca adora embaralhar:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Conceito",
+      "O que é",
+      "Grau de confiabilidade"
+     ],
+     "linhas": [
+      [
+       "**Aferição de idade**",
+       "Termo **geral**: procedimentos para **verificar, estimar ou inferir**, direta ou indiretamente, a idade ou faixa etária (análise documental, biométrica, padrões de uso e outros meios idôneos).",
+       "Variável. É o gênero."
+      ],
+      [
+       "**Verificação de idade**",
+       "Procedimento **específico** de aferição de **alto grau de confiabilidade**, nos termos da ANPD, baseado na **conferência da veracidade** do atributo etário (mecanismos técnicos ou documentais).",
+       "**Alto**"
+      ],
+      [
+       "**Sinal de idade**",
+       "Informação ou credencial que **atesta a idade ou a faixa etária** aos fornecedores **sem revelar dados pessoais adicionais**.",
+       "Depende de quem emite (loja, sistema operacional)."
+      ],
+      [
+       "**Autodeclaração de idade**",
+       "Método limitado à **indicação feita pelo próprio usuário**, sem evidências adicionais.",
+       "**Baixo.** Em muitas hipóteses é **vedada** pela lei."
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Gênero e espécie",
+     "paragrafos": [
+      "**Aferição** é o gênero. **Verificação** é uma espécie de aferição (a de alto grau de confiabilidade). A **autodeclaração** é o método mais frágil e, para conteúdo impróprio, inadequado ou proibido, **não vale**."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-3-04",
+      "q-eca-3-13"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Os mecanismos de aferição de idade (Capítulo IV da lei)",
+   "blocos": [
+    {
+     "t": "svg",
+     "arquivo": "fluxo-sinal-idade.svg",
+     "alt": "Fluxo do sinal de idade: usuário, loja ou sistema operacional, aplicativo",
+     "legenda": "A loja ou o sistema operacional ‘sabe’ a idade e repassa só o necessário; o aplicativo ainda responde pelo seu produto."
+    },
+    {
+     "t": "p",
+     "texto": "O Capítulo IV (arts. 10 a 15) trata dos mecanismos de aferição de idade. O ponto central é a **divisão de tarefas** entre quem controla o ‘aparelho’ (sistema operacional e loja) e quem oferece o aplicativo ou serviço."
+    },
+    {
+     "t": "h3",
+     "texto": "Art. 10 e art. 11"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 10**: os fornecedores devem adotar mecanismos para proporcionar **experiências adequadas à idade**, respeitada a **autonomia progressiva** e a **diversidade de contextos socioeconômicos brasileiros**.",
+      "**Art. 11**: o **poder público** pode atuar como **regulador, certificador ou promotor** de soluções técnicas de verificação de idade, observados a legalidade, a proteção da privacidade e os direitos fundamentais. Deve assegurar **participação social** (consulta pública e outros mecanismos)."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Art. 12: lojas de aplicações e sistemas operacionais"
+    },
+    {
+     "t": "p",
+     "texto": "Os provedores de **lojas de aplicações de internet** e de **sistemas operacionais de terminais** devem:"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "tomar medidas **proporcionais, auditáveis e tecnicamente seguras** para aferir a idade ou a faixa etária, observando os princípios do art. 6º da LGPD;",
+      "permitir que os pais configurem mecanismos de **supervisão parental voluntários** e supervisionem, de forma ativa, o acesso a aplicativos e conteúdos;",
+      "possibilitar, por meio de **API segura** e pautada pela **privacidade desde o padrão**, o fornecimento do **sinal de idade** aos provedores de aplicações, exclusivamente para cumprir a lei."
+     ]
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 1º**: o sinal de idade por API obedece ao princípio da **minimização de dados**, sendo **vedado** qualquer compartilhamento **contínuo, automatizado e irrestrito** de dados pessoais de crianças e adolescentes.",
+      "**§ 2º**: o **download de aplicativos** por crianças e adolescentes depende de **consentimento livre e informado dos pais ou responsáveis**, respeitada a autonomia progressiva, **vedada a presunção de autorização** na ausência de manifestação dos pais.",
+      "**§ 3º**: ato do **Poder Executivo** regulamentará requisitos mínimos de transparência, segurança e interoperabilidade."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Silêncio dos pais não é autorização",
+     "paragrafos": [
+      "O art. 12, § 2º, é direto: **ausência de manifestação dos pais não pode ser presumida como autorização** para o download. Alternativa que diga que ‘o silêncio dos responsáveis equivale a consentimento tácito’ está **errada**."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Arts. 13 a 15"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 13**: os dados coletados para **verificação de idade** só podem ser usados para **essa finalidade**, **vedado** qualquer outro propósito.",
+      "**Art. 14**: os fornecedores devem adotar medidas técnicas e organizacionais para **receber as informações de idade** (sinal de idade) enviadas por lojas e sistemas. **Parágrafo único**: mesmo assim, devem ter **mecanismos próprios** para impedir acesso indevido a conteúdos inadequados.",
+      "**Art. 15**: cumprir o capítulo **não exime os demais agentes da cadeia digital**: todos respondem de forma **solidária** pela proteção integral."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "atencao",
+     "titulo": "Responsabilidade solidária",
+     "paragrafos": [
+      "Se a loja de aplicativos fornece o sinal de idade, o aplicativo **não fica livre** de proteger por conta própria. O art. 14, parágrafo único, e o art. 15 reforçam que **todos os agentes** da cadeia respondem **solidariamente**."
+     ]
+    },
+    {
+     "t": "caso",
+     "titulo": "loja, jogo e pais",
+     "cenario": "Maria, 14 anos, tenta baixar o jogo ‘Arena X’, que tem caixas de recompensa (loot boxes) e chat aberto. A loja de aplicativos do celular já sabe que Maria é adolescente.",
+     "pergunta": "Quem faz o quê, segundo a lei e o decreto?",
+     "resposta": [
+      "A **loja/sistema operacional** afere a idade de forma proporcional e fornece o **sinal de idade** ao jogo por API, **gratuitamente** e sem data de nascimento exata (art. 12, III; Decreto, art. 25).",
+      "O **download** por adolescente depende de **consentimento livre e informado dos pais**; o silêncio não vale (art. 12, § 2º).",
+      "O **jogo** recebe o sinal e **adequa a experiência** (Decreto, art. 26), mas mantém **mecanismos próprios**. Com loot boxes, deve **verificar a idade** ou oferecer versão sem elas (Decreto, art. 23); com chat, deve limitar interações por padrão (art. 21, parágrafo único).",
+      "Todos respondem **solidariamente** pela proteção (art. 15)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-3-06",
+      "q-eca-3-07",
+      "q-eca-3-08",
+      "q-eca-3-15"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "O que o Decreto 12.880 acrescenta (arts. 24 a 30)",
+   "blocos": [
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 24**: os mecanismos de aferição observam **proporcionalidade ao risco**, **acurácia, robustez e confiabilidade**, vedação de uso dos dados para outra finalidade, **minimização de dados**, proteção da privacidade e vedação ao compartilhamento contínuo, automatizado e irrestrito.",
+      "**Art. 25**: lojas e sistemas operacionais fornecem o **sinal de idade gratuitamente** aos fornecedores. O sinal fica limitado aos dados **estritamente necessários** à confirmação da idade mínima exigida, **vedado o envio de data de nascimento exata**, da identidade civil ou de dados de perfilamento (§ 1º).",
+      "**Art. 26**: quem oferece conteúdo impróprio, inadequado ou proibido deve **receber os sinais de idade**, e, a partir deles, **adequar a experiência** do produto ou serviço.",
+      "**Art. 27**: quem afere ou verifica a idade deve dar ao usuário **meio adequado para contestar** a idade ou faixa etária definida.",
+      "**Art. 28**: o **Ministério da Gestão e da Inovação em Serviços Públicos (MGI)** poderá disponibilizar **soluções públicas** de verificação de idade, **gratuitas** para os cidadãos, sem prejuízo das soluções privadas.",
+      "**Art. 29**: a **ANPD** pode determinar medidas técnicas adicionais para impedir ou dificultar **mecanismos que visem burlar** as regras (por exemplo, formas de contornar a verificação), observado o art. 34, §§ 1º e 2º, da lei (sem vigilância massiva, com abordagem responsiva).",
+      "**Art. 30**: a ANPD **disciplinará a certificação** de soluções técnicas de aferição de idade, diretamente ou por meio do **reconhecimento de entidades acreditadoras**."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "‘Data de nascimento exata’ não vai no sinal",
+     "paragrafos": [
+      "O sinal de idade serve para dizer ‘este usuário tem a idade mínima exigida’, e não para entregar a data de nascimento exata, a identidade civil ou dados de perfilamento. Essa limitação é cobrada como contraste com a ideia equivocada de que a loja deveria enviar **todos os dados cadastrais**."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "anpd",
+     "titulo": "Na prática da ANPD: certificação e anticircunvenção",
+     "paragrafos": [
+      "A ANPD pode **disciplinar a certificação** de soluções de aferição de idade (Decreto, art. 30) e determinar medidas contra **tentativas de burlar** os mecanismos (art. 29), sempre sem vigilância massiva e com abordagem responsiva. É um trabalho de **regulação técnica**: padrões, testes e auditoria."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-3-05",
+      "q-eca-3-09",
+      "q-eca-3-14"
+     ]
+    }
+   ]
+  }
+ ],
+ "fechamento": {
+  "checklist": [
+   "Diferenciar impróprio/inadequado de **proibido** e dizer a consequência de cada um.",
+   "Explicar por que a verificação é ‘a cada acesso’ e por que a autodeclaração é vedada.",
+   "Distinguir **aferição**, **verificação**, **sinal de idade** e **autodeclaração**.",
+   "Dizer o que a loja/SO faz, o que o aplicativo faz e por que a responsabilidade é **solidária**."
+  ],
+  "cartoes": true
+ },
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025, arts. 9º a 15 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026, arts. 2º, 14 a 30 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ]
+}

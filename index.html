@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://apis.google.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebaseapp.com; frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; img-src 'self' data: https://*.googleusercontent.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="Estudo ANPD: aulas didáticas, mapas mentais, cartões e questões no estilo Cebraspe, com a lei sempre à mão.">
+<meta name="theme-color" content="#0b4f6c">
+<title>Estudo ANPD</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b4f6c'/%3E%3Cpath d='M32 12 14 20v12c0 11 7.5 18 18 22 10.5-4 18-11 18-22V20z' fill='none' stroke='%23f5b942' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='m24 32 6 6 11-12' fill='none' stroke='%23f5b942' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+<script>
+  // aplica tema e tamanho antes de pintar (evita "piscar")
+  try { var a = (JSON.parse(localStorage.getItem('estudo-anpd:v1') || '{}').ajustes) || {}; var h = document.documentElement;
+    h.dataset.tema = a.tema || 'auto'; h.dataset.fonte = a.fonte || 'sistema'; h.dataset.espaco = a.espaco || 'normal';
+    h.style.fontSize = (a.tam || 100) + '%'; if (a.reduzir) h.dataset.reduzir = '1'; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="faixa-dev" id="faixaDev" role="note">Versão em desenvolvimento · conteúdo gerado por IA a partir das leis · confira sempre a fonte</div>
+<header class="topo" id="topo">
+  <a class="marca" href="#/" aria-label="Estudo ANPD, início"><span class="marca-ico" aria-hidden="true">🛡️</span><span class="marca-txt">Estudo ANPD</span></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#/" data-rota="hoje">Hoje</a>
+    <a href="#/aulas" data-rota="aulas">Aulas</a>
+    <a href="#/cartoes" data-rota="cartoes">Cartões</a>
+    <a href="#/questoes" data-rota="questoes">Questões</a>
+    <a href="#/leis" data-rota="leis">Leis</a>
+    <a href="#/progresso" data-rota="progresso">Progresso</a>
+  </nav>
+  <div class="topo-acoes">
+    <button class="chip-pomo" id="pomo" type="button" title="Cronômetro de foco (25 min) e pausa (5 min)" aria-label="Cronômetro de foco">⏱ 25:00</button>
+    <button class="btn-icone" id="btnAjustes" type="button" title="Ajustes de leitura" aria-label="Ajustes de leitura">Aa</button>
+    <button class="btn-conta" id="btnConta" type="button">Entrar</button>
+  </div>
+</header>
+<main id="conteudo" class="conteudo" tabindex="-1"><p class="carregando">Carregando…</p></main>
+<div class="gaveta-fundo" id="gavetaFundo" hidden></div>
+<aside class="gaveta" id="gaveta" role="dialog" aria-modal="true" aria-label="Fonte oficial" hidden></aside>
+<div class="modal-fundo" id="modalFundo" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" hidden></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script type="module" src="js/app.js"></script>
+<noscript><p class="aviso">Este site precisa de JavaScript.</p></noscript>
+</body>
+</html>

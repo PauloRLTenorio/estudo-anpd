@@ -1,0 +1,500 @@
+{
+ "cartoes": [
+  {
+   "id": "c-eca-001",
+   "aula": "eca-1-visao-geral",
+   "frente": "Qual é o apelido da Lei 15.211/2025 e o que ela dispõe?",
+   "verso": "**ECA Digital** (Estatuto Digital da Criança e do Adolescente): dispõe sobre a proteção de crianças e adolescentes em ambientes digitais.",
+   "fonte": "Lei 15.211/2025, ementa",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-002",
+   "aula": "eca-1-visao-geral",
+   "frente": "Quando o ECA Digital foi publicado e quando entrou em vigor?",
+   "verso": "Publicado em **17/09/2025**; em vigor desde **17/03/2026** (data fixada pela Lei 15.352/2026).",
+   "fonte": "art. 41-A",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-003",
+   "aula": "eca-1-visao-geral",
+   "frente": "Por quais **dois critérios** um produto ou serviço entra no alcance da lei?",
+   "verso": "**Direcionado** a crianças e adolescentes no País **ou** de **acesso provável** por eles, **independentemente da localização** do fornecedor.",
+   "fonte": "art. 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-004",
+   "aula": "eca-1-visao-geral",
+   "frente": "Quais as três situações de ‘acesso provável’? (mnemônico A-F-R)",
+   "verso": "**A**tratividade (probabilidade de uso), **F**acilidade de acesso e utilização, **R**isco significativo à privacidade, à segurança ou ao desenvolvimento biopsicossocial.",
+   "fonte": "art. 1º, parágrafo único",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-005",
+   "aula": "eca-1-visao-geral",
+   "frente": "Perfilamento é só tratamento automatizado?",
+   "verso": "**Não.** É tratamento de dados pessoais **automatizado ou não** para classificar a pessoa em perfil e fazer inferências.",
+   "fonte": "art. 2º, V",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-006",
+   "aula": "eca-1-visao-geral",
+   "frente": "Monetização x impulsionamento: qual a diferença?",
+   "verso": "**Monetização:** remuneração direta ou indireta pelo conteúdo. **Impulsionamento:** ampliação artificial do alcance **mediante pagamento** ou valor estimável em dinheiro.",
+   "fonte": "art. 2º, XI e XII",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-007",
+   "aula": "eca-1-visao-geral",
+   "frente": "Quem é a autoridade do ECA Digital e por qual norma foi designada?",
+   "verso": "A **ANPD**, designada pelo **Decreto 12.622/2025** (17/09/2025).",
+   "fonte": "Decreto 12.622, art. 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-008",
+   "aula": "eca-1-visao-geral",
+   "frente": "De onde vêm os conceitos de criança e adolescente na lei?",
+   "verso": "Do **art. 2º do ECA** (criança até 12 anos incompletos; adolescente de 12 a 18).",
+   "fonte": "art. 2º, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-009",
+   "aula": "eca-1-visao-geral",
+   "frente": "Os pais saem de cena com a lei?",
+   "verso": "**Não.** A criança tem direito de ser educada e acompanhada pelos pais: **cuidado ativo e contínuo**, com ferramentas de supervisão. A lei soma deveres das empresas.",
+   "fonte": "art. 3º, parágrafo único",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-010",
+   "aula": "eca-1-visao-geral",
+   "frente": "Cite quatro dos nove fundamentos do uso por crianças e adolescentes.",
+   "verso": "Ex.: proteção integral; prevalência absoluta dos interesses; autonomia progressiva; proteção contra exploração comercial; educação digital; transparência no tratamento de dados.",
+   "fonte": "art. 4º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-011",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "O que significa PPIS no art. 5º?",
+   "verso": "Deveres de **P**revenção, **P**roteção, **I**nformação e **S**egurança.",
+   "fonte": "art. 5º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-012",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "O que a lei considera ‘melhor interesse’ (art. 5º, § 2º)?",
+   "verso": "Proteção da privacidade, segurança, saúde mental e física, acesso à informação, liberdade de participação, acesso significativo às tecnologias e bem-estar.",
+   "fonte": "art. 5º, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-013",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Quais são os 6 riscos que o art. 6º manda prevenir?",
+   "verso": "Exploração e abuso sexual; violência/bullying/assédio; danos à saúde (suicídio, automutilação…); jogos de azar, tabaco, álcool, narcóticos; publicidade predatória; pornografia.",
+   "fonte": "art. 6º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-014",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "O art. 6º fala em risco de quê? (4 verbos)",
+   "verso": "**Acesso, exposição, recomendação** ou **facilitação de contato**.",
+   "fonte": "art. 6º, caput",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-015",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Privacidade por padrão: qual deve ser a configuração inicial?",
+   "verso": "O **modelo mais protetivo disponível**. Escolhas menos protetivas exigem informação clara ao usuário.",
+   "fonte": "art. 7º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-016",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Cite os 5 deveres do art. 8º.",
+   "verso": "Gerenciar riscos; avaliar conteúdo por faixa etária; impedir acesso a conteúdo ilegal/pornográfico; evitar uso compulsivo por padrão; informar a faixa etária a **todos** os usuários, no acesso.",
+   "fonte": "art. 8º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-017",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Quais os 4 mecanismos de incentivo ao uso excessivo (Decreto)?",
+   "verso": "Ocultar pontos naturais de parada; acionar novos conteúdos sem solicitação; oferecer recompensas pelo tempo de uso; notificações excessivas.",
+   "fonte": "Decreto 12.880, art. 9º, parágrafo único",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-018",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "O que são práticas manipulativas, enganosas ou coercitivas (dark patterns)?",
+   "verso": "Arquiteturas de escolha, fluxos ou funcionalidades com **objetivo ou efeito** de interferir na autonomia do usuário ou explorar vulnerabilidades cognitivas e etárias.",
+   "fonte": "Decreto 12.880, art. 10",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-019",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Quais os 4 deveres de quem oferece IA conversacional a crianças e adolescentes?",
+   "verso": "Transparência sobre o caráter **sintético**; prevenir **manipulação comportamental**; avaliar o **risco algorítmico**; salvaguardas ao desenvolvimento físico, mental e psicossocial.",
+   "fonte": "Decreto 12.880, art. 11",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-020",
+   "aula": "eca-2-deveres-gerais",
+   "frente": "Interfaces que enfraquecem a supervisão parental: o que diz a lei?",
+   "verso": "É **vedado** projetar, modificar ou manipular interfaces para comprometer a autonomia, a decisão ou a escolha do usuário, especialmente se enfraquecer a supervisão.",
+   "fonte": "art. 18, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-021",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Impróprio/inadequado x proibido: qual a exigência para cada um?",
+   "verso": "**Impróprio:** classificação indicativa + segurança por padrão + supervisão parental (cumulativos). **Proibido:** verificação de idade eficaz + impedir o acesso.",
+   "fonte": "Decreto 12.880, arts. 14 e 15",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-022",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "O que o art. 9º, § 1º exige para conteúdo impróprio, inadequado ou proibido?",
+   "verso": "Mecanismos confiáveis de verificação de idade **a cada acesso**, **vedada a autodeclaração**.",
+   "fonte": "art. 9º, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-023",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Aferição x verificação de idade",
+   "verso": "**Aferição** é o gênero (verificar, estimar ou inferir). **Verificação** é a aferição de **alto grau de confiabilidade**.",
+   "fonte": "Decreto 12.880, art. 2º, IV e V",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-024",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "O que é o ‘sinal de idade’?",
+   "verso": "Informação ou credencial que **atesta a idade ou a faixa etária** sem revelar dados pessoais adicionais.",
+   "fonte": "Decreto 12.880, art. 2º, VI",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-025",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "O que lojas de apps e sistemas operacionais devem fazer (art. 12)?",
+   "verso": "Aferir a idade (proporcional, auditável); permitir supervisão parental voluntária; fornecer **sinal de idade por API segura**.",
+   "fonte": "art. 12",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-026",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "O silêncio dos pais autoriza o download de um app por criança?",
+   "verso": "**Não.** Exige consentimento livre e informado dos pais; **vedada a presunção** de autorização.",
+   "fonte": "art. 12, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-027",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Para que podem ser usados os dados coletados na verificação de idade?",
+   "verso": "**Unicamente** para a verificação de idade. Qualquer outro propósito é vedado.",
+   "fonte": "art. 13",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-028",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "O sinal de idade pode enviar a data de nascimento exata?",
+   "verso": "**Não.** Só o estritamente necessário para confirmar a idade mínima; vedado enviar data de nascimento exata, identidade civil ou dados de perfilamento.",
+   "fonte": "Decreto 12.880, art. 25, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-029",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "A loja já fornece o sinal de idade: o app pode relaxar?",
+   "verso": "**Não.** O app mantém **mecanismos próprios** (art. 14, p. único) e a cadeia responde **solidariamente** (art. 15).",
+   "fonte": "art. 14, parágrafo único",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-030",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Que saída tem a rede social que oferece conteúdo proibido?",
+   "verso": "Duas: criar **versões sem** o conteúdo (dispensa a verificação) **ou** adotar verificação de idade efetiva, vedada a autodeclaração.",
+   "fonte": "Decreto 12.880, art. 19",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-031",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Quantas e quais são as categorias proibidas do art. 15, § 1º?",
+   "verso": "**11:** armas; álcool; fumígenos; produtos que causam dependência; fogos; jogos de azar/apostas; loot boxes; pornografia; acompanhantes; encontros sexuais; outras vedações legais.",
+   "fonte": "Decreto 12.880, art. 15, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-032",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Que serviços devem vedar contas de menores e remover as existentes?",
+   "verso": "Os dos incisos **VI a X**: jogos de azar, loot boxes, pornografia, acompanhantes e encontros de cunho sexual.",
+   "fonte": "Decreto 12.880, art. 15, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-033",
+   "aula": "eca-3-idade-e-conteudo",
+   "frente": "Quem pode oferecer solução pública e gratuita de verificação de idade?",
+   "verso": "O **MGI** (Ministério da Gestão e da Inovação), sem prejuízo das soluções privadas.",
+   "fonte": "Decreto 12.880, art. 28",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-034",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Cite o que as ferramentas de supervisão devem permitir aos pais.",
+   "verso": "Ver e configurar conta e privacidade; restringir compras; identificar **perfis de adultos** em contato; ver tempo de uso; ativar/desativar salvaguardas; ter tudo em português.",
+   "fonte": "art. 18",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-035",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Quais garantias mínimas o art. 17, § 4º dá sobre recomendação e localização?",
+   "verso": "Controle sobre **recomendação personalizada** (com opção de desativar) e **restrição ao compartilhamento de geolocalização** com aviso.",
+   "fonte": "art. 17, § 4º, V e VI",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-036",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Os produtos de monitoramento infantil precisam avisar a criança?",
+   "verso": "**Sim.** Devem informar a criança ou o adolescente, em linguagem apropriada, de que há monitoramento.",
+   "fonte": "art. 19, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-037",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Caixas de recompensa (loot boxes) para esse público: permitidas?",
+   "verso": "**Vedadas** em jogos direcionados a crianças e adolescentes ou de acesso provável por eles.",
+   "fonte": "art. 20",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-038",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Como o decreto manda cumprir a vedação às loot boxes?",
+   "verso": "Verificar a idade para impedir o acesso à funcionalidade, **ou** oferecer versão sem loot boxes (ou restringi-las por padrão), caso em que a verificação é dispensada.",
+   "fonte": "Decreto 12.880, art. 23",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-039",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Quais técnicas são vedadas para direcionar publicidade comercial ao público infantojuvenil?",
+   "verso": "**Cinco:** perfilamento, análise emocional, realidade aumentada, realidade estendida e realidade virtual.",
+   "fonte": "art. 22",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-040",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "O que o art. 26 veda?",
+   "verso": "Criar **perfis comportamentais** de crianças e adolescentes (inclusive com dados da verificação de idade e dados coletivos) **para publicidade comercial**.",
+   "fonte": "art. 26",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-041",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Conteúdo monetizado que explora habitualmente a imagem ou a rotina de criança exige o quê?",
+   "verso": "**Autorização judicial** (art. 149 do ECA). Sem ela, o conteúdo deve ser retirado imediatamente.",
+   "fonte": "Decreto 12.880, art. 34",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-042",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Até que idade a conta em rede social deve estar vinculada a um responsável?",
+   "verso": "Até **16 anos** (vinculada à conta de um dos responsáveis legais).",
+   "fonte": "art. 24",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-043",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "O que fazer diante de indícios de conta de menor em desconformidade com a idade mínima?",
+   "verso": "**Suspender o acesso** e assegurar procedimento **célere e acessível** para o responsável apresentar apelação e comprovar a idade.",
+   "fonte": "art. 24, § 4º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-044",
+   "aula": "eca-4-supervisao-jogos-publicidade",
+   "frente": "Sem conta de responsável, a criança pode reduzir a proteção da supervisão?",
+   "verso": "**Não.** É vedada a alteração para nível menor que o padrão dos arts. 3º e 7º.",
+   "fonte": "art. 24, § 5º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-045",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "O que o art. 27 manda remover e comunicar?",
+   "verso": "Conteúdos de **aparente exploração, abuso sexual, sequestro e aliciamento** de crianças e adolescentes, às autoridades competentes.",
+   "fonte": "art. 27",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-046",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Por quanto tempo reter os dados associados a um relatório de abuso sexual?",
+   "verso": "Pelo prazo do **art. 15 do Marco Civil** (6 meses), podendo ser superior mediante requerimento.",
+   "fonte": "art. 27, §§ 2º e 3º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-047",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Quem recebe os relatórios de notificação com indícios de crime?",
+   "verso": "A **Polícia Federal**, por meio do **Centro Nacional de Triagem de Notificações**.",
+   "fonte": "Decreto 12.880, arts. 36 e 37",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-048",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Quando a retirada de conteúdo independe de ordem judicial?",
+   "verso": "Quando comunicada pela **vítima, seus representantes, MP, polícia ou entidade habilitada** de defesa dos direitos de crianças e adolescentes.",
+   "fonte": "art. 29 e Decreto 12.880, art. 43",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-049",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "A denúncia anônima é aceita?",
+   "verso": "**Não.** A notificação deve identificar o conteúdo e o **autor**, sob pena de nulidade.",
+   "fonte": "art. 29, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-050",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Quem habilita as entidades da sociedade civil que podem denunciar?",
+   "verso": "A **ANPD** (requisitos: experiência, independência, procedimentos de qualidade e **sem fins lucrativos**).",
+   "fonte": "Decreto 12.880, art. 44",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-051",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Quem deve publicar relatórios semestrais de transparência?",
+   "verso": "Provedores com **mais de 1.000.000 de usuários** registrados na faixa etária, em **português**, no seu site.",
+   "fonte": "art. 31",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-052",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Cite as 4 sanções do art. 35 e quem aplica.",
+   "verso": "I **Advertência** (até 30 dias) e II **multa** — ANPD. III **Suspensão** e IV **proibição** — Poder Judiciário.",
+   "fonte": "art. 35",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-053",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Qual o teto da multa do ECA Digital?",
+   "verso": "Até **10%** do faturamento do grupo econômico no Brasil; sem faturamento, **R$ 10 a R$ 1.000 por usuário**, limitado a **R$ 50 milhões** por infração.",
+   "fonte": "art. 35, II",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-054",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "A filial no Brasil responde pela multa da empresa estrangeira?",
+   "verso": "**Sim, solidariamente** (filial, sucursal, escritório ou estabelecimento no País).",
+   "fonte": "art. 35, § 2º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-055",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Quem recebe e distribui as ordens judiciais de bloqueio?",
+   "verso": "**Anatel** (prestadoras de conexão e demais agentes) e **CGI.br** (nomes sob o domínio .br).",
+   "fonte": "Decreto 12.622, art. 3º, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-056",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Para onde vão as multas?",
+   "verso": "Ao **Fundo Nacional para a Criança e o Adolescente**, por **5 anos**.",
+   "fonte": "art. 36-A",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-057",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Falha isolada ou residual na moderação gera penalidade?",
+   "verso": "**Não.** O art. 35 incide quando há **falha reincidente** (negligência ou insuficiência de resposta a violações graves).",
+   "fonte": "Decreto 12.880, art. 40",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-058",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "A regulamentação pode autorizar vigilância massiva?",
+   "verso": "**Nunca.** É vedada a regulamentação que resulte em vigilância massiva, genérica ou indiscriminada.",
+   "fonte": "art. 34, § 1º",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-059",
+   "aula": "eca-5-violacoes-governanca-sancoes",
+   "frente": "Que exigência vale para fornecedores estrangeiros?",
+   "verso": "Manter **representante legal no País**, com poderes para receber citações e notificações e responder às autoridades.",
+   "fonte": "art. 40",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-060",
+   "aula": "eca-6-revisao-e-comparacoes",
+   "frente": "LGPD e ECA Digital: como se encaixam para dados de crianças?",
+   "verso": "**Duas camadas:** LGPD (art. 14: melhor interesse, consentimento parental) + ECA Digital (privacidade por padrão, verificação de idade, supervisão, vedações). A ANPD aplica as duas.",
+   "fonte": "art. 3º e art. 16",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-061",
+   "aula": "eca-6-revisao-e-comparacoes",
+   "frente": "O que o decreto 12.880 instituiu além de regulamentar a lei?",
+   "verso": "A **Política Nacional de Promoção e Proteção dos Direitos da Criança e do Adolescente no Ambiente Digital** e autorizou o **Centro Nacional de Triagem de Notificações**.",
+   "fonte": "Decreto 12.880, art. 1º, II",
+   "lei": "l15211"
+  },
+  {
+   "id": "c-eca-062",
+   "aula": "eca-6-revisao-e-comparacoes",
+   "frente": "Qual lei das agências a ANPD deve observar no processo decisório do ECA Digital?",
+   "verso": "O **Capítulo I da Lei 13.848/2019**.",
+   "fonte": "art. 2º, X",
+   "lei": "l15211"
+  }
+ ]
+}

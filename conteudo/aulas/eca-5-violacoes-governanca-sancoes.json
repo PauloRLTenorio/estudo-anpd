@@ -1,0 +1,394 @@
+{
+ "id": "eca-5-violacoes-governanca-sancoes",
+ "modulo": "eca-digital",
+ "ordem": 5,
+ "titulo": "5. Violações graves, denúncia, transparência, governança e sanções",
+ "tempo": 22,
+ "lei": "l15211",
+ "resumo": "Arts. 27 a 41-A da lei e os decretos 12.622/2025 e 12.880/2026: o que deve ser removido e comunicado, como funciona a denúncia sem ordem judicial, os relatórios de transparência, quem fiscaliza e quais as penalidades (com valores).",
+ "em30": [
+  "Remover e comunicar **exploração, abuso sexual, sequestro e aliciamento** (art. 27); os relatórios vão à **Polícia Federal**.",
+  "Retirada **sem ordem judicial** se a comunicação vier da vítima, do MP, da polícia ou de entidade habilitada; **denúncia anônima é vedada**.",
+  "Sanções: advertência (até 30 dias) e multa (até 10% ou R$ 50 mi) pela **ANPD**; suspensão e proibição pelo **Judiciário**."
+ ],
+ "porqueANPD": "É a parte da **fiscalização**: relatórios de transparência, processo sancionador e dosimetria. Entender **quem faz o quê** (ANPD, Judiciário, Anatel, CGI.br, Polícia Federal) e os **limites** (proporcionalidade, abordagem responsiva e proibição de vigilância massiva) é o que separa uma ação regulatória sólida de um excesso.",
+ "passos": [
+  {
+   "titulo": "Violações graves: remover e comunicar (art. 27)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 27 vale para os fornecedores de produtos ou serviços de TI **disponíveis no território nacional** (não só os direcionados a crianças). Eles devem **remover e comunicar** às autoridades nacionais e internacionais competentes, na forma de regulamento, os conteúdos de **aparente**:"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**exploração**;",
+      "**abuso sexual**;",
+      "**sequestro**;",
+      "**aliciamento**,",
+      "detectados em seus produtos ou serviços, **direta ou indiretamente**."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "Os relatórios de notificação vão para a autoridade competente, observados requisitos e prazos de regulamento (§ 1º). E os fornecedores devem **reter**, pelo prazo do **art. 15 do Marco Civil da Internet** (seis meses para provedores de aplicação), o conteúdo, os metadados e os dados do usuário responsável associados ao relatório (§ 2º). O prazo pode ser **superior** se houver requerimento nos termos do § 2º do art. 15 do Marco Civil (§ 3º)."
+    },
+    {
+     "t": "h3",
+     "texto": "O que o Decreto 12.880/2026 organizou"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 36**: a **Polícia Federal** é a autoridade competente para o **recebimento centralizado, processamento, triagem e gerenciamento** dos relatórios de notificação.",
+      "**Art. 37**: autoriza criar o **Centro Nacional de Triagem de Notificações**, no âmbito da Polícia Federal, que recebe e valida os relatórios, armazena as informações, faz a triagem para identificar suspeitos e os encaminha às polícias judiciárias.",
+      "**Art. 38**: os relatórios têm **classificação de sigilo** compatível com a natureza sensível das informações.",
+      "**Art. 39**: os fornecedores devem comunicar ao Centro as violações que decorram de: (I) conteúdos que evidenciem **infrações penais ou atos infracionais ligados à exploração, ao abuso ou ao aliciamento sexual**; (II) **sequestro e cárcere privado**; (III) **aliciamento, recrutamento ou cooptação** para práticas que representem risco crível, iminente ou em andamento de **lesão física grave ou morte**, incluídos **tráfico** de crianças e adolescentes ou atos preparatórios de **violência extrema contra comunidade escolar** ou grupos vulnerabilizados.",
+      "**Art. 40**: o descumprimento do art. 27 **sujeita às penalidades do art. 35** quando houver **falha reincidente** nos mecanismos de moderação. **Falha isolada ou residual**, inerente ao estado da técnica e à natureza da operação, **não** gera penalidade, observados proporcionalidade e razoabilidade (§ 2º).",
+      "**Art. 42**: o cumprimento será feito por **sistemas automatizados**, com mecanismos que impeçam a disseminação do conteúdo violador e evitem a dispersão de investigações."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Quem recebe os relatórios?",
+     "paragrafos": [
+      "Não é a ANPD. Os **relatórios de notificação de conteúdo** com indícios de crime vão para a **Polícia Federal** (Centro Nacional de Triagem de Notificações). A ANPD fiscaliza o cumprimento da lei e pune, mas **não é o destino** desses relatórios."
+     ]
+    },
+    {
+     "t": "caso",
+     "titulo": "a falha na moderação",
+     "cenario": "Uma plataforma deixa de detectar, em um único dia, um conteúdo de aliciamento, que é removido assim que notificado. Meses depois, relatórios mostram a mesma falha em dezenas de casos, sem ajuste nos sistemas.",
+     "pergunta": "Em qual das duas situações o art. 35 pode ser aplicado?",
+     "resposta": [
+      "O Decreto 12.880 (art. 40) liga as penalidades do art. 35 à **falha reincidente** nos mecanismos de moderação (negligência ou insuficiência de resposta a violações graves).",
+      "A **falha isolada ou residual**, inerente ao estado da técnica, **não** gera penalidade, observadas proporcionalidade e razoabilidade (art. 40, § 2º).",
+      "A gradação considera gravidade, reincidência, capacidade econômica e finalidade social (art. 35, § 1º). **Advertência e multa:** ANPD. **Suspensão e proibição:** Judiciário (art. 35, § 5º)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-07",
+      "q-eca-5-17",
+      "q-eca-5-13",
+      "q-eca-5-19"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Reporte e retirada de conteúdo (arts. 28 a 30)",
+   "blocos": [
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 28**: os fornecedores direcionados a crianças e adolescentes (ou de acesso provável) devem disponibilizar **mecanismos de notificação** de violações. Notificados, devem, quando for o caso, **oficiar às autoridades** competentes para investigação. O Decreto (art. 41) exige mecanismos **acessíveis, gratuitos, efetivos e amplamente divulgados**.",
+      "**Art. 29**: devem **retirar o conteúdo** que viola direitos de crianças e adolescentes **assim que comunicados** do caráter ofensivo, **independentemente de ordem judicial**, quando a comunicação vier da **vítima, de seus representantes, do Ministério Público ou de entidades representativas** de defesa dos direitos de crianças e adolescentes."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "info",
+     "titulo": "Comparação com o Marco Civil",
+     "paragrafos": [
+      "No regime geral do Marco Civil, a responsabilidade do provedor por conteúdo de terceiros, em regra, depende de **ordem judicial**. O ECA Digital cria exceção específica: para conteúdo que viole direitos de crianças e adolescentes, **a retirada independe de ordem judicial** quando a comunicação vem das fontes legitimadas."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O **art. 43 do decreto** detalha os legitimados a denunciar: (I) a **vítima ou seus representantes**; (II) o **Ministério Público**; (III) as **autoridades policiais**; (IV) as **entidades representativas da sociedade civil** de defesa dos direitos de crianças e adolescentes de reconhecida atuação nacional. O **art. 44** diz que **compete à ANPD habilitar** essas entidades (IV), que devem, **cumulativamente**: ter experiência na proteção de direitos no ambiente digital, ser **independentes** dos fornecedores, adotar procedimentos que assegurem qualidade e imparcialidade e **não ter fins lucrativos**."
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 2º do art. 29 da lei**: a notificação deve conter elementos que permitam a **identificação técnica específica** do conteúdo e do **autor da notificação**, sob pena de nulidade. **É vedada a denúncia anônima.**",
+      "**§ 3º**: os provedores devem tornar **público e de fácil acesso** o mecanismo de notificação.",
+      "**§ 4º**: **não** estão sujeitos a esse procedimento os **conteúdos jornalísticos** e os submetidos a **controle editorial**."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Contestação (art. 30)"
+    },
+    {
+     "t": "p",
+     "texto": "Quem publicou o conteúdo retirado tem **direito de contestação**: o fornecedor deve assegurar (I) **notificação** sobre a retirada; (II) **motivo e fundamentação**, informando se a identificação do conteúdo foi por **análise humana ou automatizada**; (III) **possibilidade de recurso**; (IV) fácil acesso ao recurso; e (V) **prazos** para apresentar e responder o recurso."
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Anônima? Não.",
+     "paragrafos": [
+      "Questões trocam ‘vedada a denúncia anônima’ por ‘admite denúncia anônima, desde que fundamentada’. Está **errado**: o art. 29, § 2º, exige a identificação do **autor** da notificação, sob pena de **nulidade**."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-01",
+      "q-eca-5-02",
+      "q-eca-5-18",
+      "q-eca-5-20"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Transparência e prestação de contas (arts. 31 a 33)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 31 impõe relatórios aos provedores de aplicações direcionadas a crianças e adolescentes (ou de acesso provável) com **mais de 1.000.000 (um milhão) de usuários** nessa faixa etária registrados, com conexão no território nacional."
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Item",
+      "Regra do art. 31"
+     ],
+     "linhas": [
+      [
+       "**Gatilho**",
+       "Mais de **1 milhão** de usuários **registrados** na faixa etária, com conexão no Brasil"
+      ],
+      [
+       "**Periodicidade**",
+       "**Semestral**"
+      ],
+      [
+       "**Idioma e publicidade**",
+       "Em **língua portuguesa**, publicados no **sítio eletrônico** do provedor"
+      ],
+      [
+       "**Conteúdo mínimo (7 incisos)**",
+       "I canais de denúncia e processos de apuração; II quantidade de denúncias; III quantidade de moderação de conteúdo ou de contas, por tipo; IV medidas para identificar contas infantis em redes sociais (art. 24, § 3º) e atos ilícitos (art. 27); V aprimoramentos técnicos de proteção de dados e privacidade; VI aprimoramentos para aferir consentimento parental (art. 14, § 1º, LGPD); VII métodos e resultados das avaliações de impacto e gerenciamento de riscos à segurança e à saúde"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "**Parágrafo único**: devem viabilizar, **de forma gratuita**, o acesso a dados necessários a **pesquisas** sobre os impactos de seus produtos nos direitos de crianças e adolescentes, por **instituições acadêmicas, científicas, tecnológicas, de inovação ou jornalísticas**, conforme regulamento, **vedado o uso comercial** e respeitados finalidade, necessidade, segurança e confidencialidade. O **Decreto (art. 48)** manda a ANPD **habilitar por edital público** essas instituições, com critérios como finalidade de pesquisa de interesse público, qualificação técnica, plano de pesquisa, declaração de ausência de fim comercial e plano de governança e segurança."
+    },
+    {
+     "t": "p",
+     "texto": "O **Decreto (art. 45)** acrescenta que esses relatórios devem informar a **quantidade de notificações recebidas** dos legitimados, por categoria, e os **dados proporcionais sobre o prosseguimento** dado a elas. E o **art. 47** exige **avaliação de impacto à segurança e à saúde** de crianças, com identificação e análise de riscos, probabilidade e gravidade, tratamento e mitigação, e acompanhamento contínuo, com **versão resumida pública** em linguagem clara."
+    },
+    {
+     "t": "h3",
+     "texto": "Uso abusivo dos instrumentos de denúncia (arts. 32 e 33)"
+    },
+    {
+     "t": "p",
+     "texto": "Para evitar que a denúncia vire arma de **censura ou perseguição**, os provedores devem adotar mecanismos para **identificar uso abusivo** (art. 32) e informar claramente as hipóteses de uso indevido e as **sanções** (art. 33). Medidas possíveis (§ 1º): **suspensão temporária** da conta, **cancelamento** em reincidência ou abuso grave e **comunicação às autoridades** quando houver indício de crime. O § 2º exige **procedimentos objetivos e transparentes**, com critérios técnicos, **notificação**, **recurso** e **prazos**; o § 3º exige **registros detalhados** dos casos e das sanções."
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-08",
+      "q-eca-5-09"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Governança (art. 34) e proporcionalidade (art. 39)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 34 diz que a autoridade **fiscaliza em todo o território nacional** e pode **editar normas complementares**. Dois limites importantes:"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 1º**: a regulamentação **não pode** autorizar nem resultar em **vigilância massiva, genérica ou indiscriminada**, vedadas práticas contra liberdade de expressão, privacidade, proteção integral e tratamento diferenciado dos dados de crianças e adolescentes. (O **art. 37, parágrafo único**, repete essa vedação.)",
+      "**§ 2º**: a autoridade deve observar as **assimetrias regulatórias** e adotar **abordagem responsiva**, com tratamento diferenciado e proporcional a serviços de natureza, risco e modelo de negócio distintos."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O **art. 39** modula obrigações dos **arts. 6º, 17, 18, 19, 20, 27, 28, 29, 31, 32 e 40** conforme as características e funcionalidades do produto, o **grau de interferência** do fornecedor sobre os conteúdos, o **número de usuários** e o **porte**. Os serviços com **controle editorial** e os de conteúdos protegidos por direitos autorais previamente licenciados ficam **dispensados** desses artigos se cumprirem condições (§ 1º): respeitar a **classificação indicativa** (ou critérios de adequação etária), dar **transparência** à classificação, oferecer **mediação parental** de acesso facilitado (restrição por faixa etária, dados pessoais tratados, interação com outros usuários e transações comerciais) e **canais de denúncia** para conteúdos em desconformidade."
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Proporcionalidade é a ideia-guia",
+     "paragrafos": [
+      "A lei não pune igual quem é grande e quem é pequeno. Gatilhos como **1 milhão de usuários** (art. 31), **grau de interferência** e **porte** (art. 39) e a **abordagem responsiva** (art. 34, § 2º) mostram a **escala de exigência**."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-11",
+      "q-eca-5-15"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Sanções (art. 35)",
+   "blocos": [
+    {
+     "t": "svg",
+     "arquivo": "escada-sancoes.svg",
+     "alt": "Escada de sanções do art. 35 e quem aplica cada uma",
+     "legenda": "Repare na cor da faixa inferior: ANPD aplica as duas primeiras; o Judiciário, as duas últimas."
+    },
+    {
+     "t": "p",
+     "texto": "Sem prejuízo de sanções cíveis, criminais ou administrativas, e assegurados o **devido processo legal, a ampla defesa e o contraditório**, os infratores estão sujeitos a:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Inciso",
+      "Sanção",
+      "Quem aplica (§ 5º)",
+      "Detalhes"
+     ],
+     "linhas": [
+      [
+       "I",
+       "**Advertência**",
+       "Autoridade (ANPD)",
+       "Com prazo de **até 30 dias** para medidas corretivas"
+      ],
+      [
+       "II",
+       "**Multa simples**",
+       "Autoridade (ANPD)",
+       "Até **10% do faturamento do grupo econômico no Brasil** no último exercício; se **não houver faturamento**, de **R$ 10,00 a R$ 1.000,00 por usuário cadastrado**, limitada a **R$ 50.000.000,00 por infração**"
+      ],
+      [
+       "III",
+       "**Suspensão temporária** das atividades",
+       "**Poder Judiciário**",
+       "Se o infrator não a implementar, ordem de bloqueio (§ 6º)"
+      ],
+      [
+       "IV",
+       "**Proibição** de exercício das atividades",
+       "**Poder Judiciário**",
+       "Idem"
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Os números do art. 35",
+     "itens": [
+      "Advertência: **até 30 dias** para corrigir.",
+      "Multa: **até 10%** do faturamento do grupo econômico **no Brasil**, no **último exercício**.",
+      "Sem faturamento: **R$ 10 a R$ 1.000 por usuário cadastrado**.",
+      "Teto: **R$ 50 milhões por infração**.",
+      "Atualização anual pelo **IPCA** (§ 4º)."
+     ]
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 1º** (gradação): proporcionalidade e razoabilidade, e ainda **gravidade** da infração (motivos e extensão do dano, individual e coletivo), **reincidência**, **capacidade econômica** (para multa) e **finalidade social** do fornecedor e impacto sobre o fluxo de informações.",
+      "**§ 2º**: na **empresa estrangeira**, **filial, sucursal, escritório ou estabelecimento** no País **responde solidariamente** pela multa.",
+      "**§ 3º**: o processo de apuração segue as normas do **ECA** para infrações administrativas.",
+      "**§ 6º**: a suspensão e a proibição, quando não implementadas pelo infrator, ocorrem por **ordem de bloqueio** dirigida às prestadoras de telecomunicações que provêm conexão à internet, às entidades gestoras de pontos de troca de tráfego, aos prestadores de resolução de nomes de domínio e aos demais agentes que viabilizam a conexão.",
+      "**Decreto 12.622/2025, art. 3º**: para cumprir as **ordens judiciais de bloqueio**, a **Anatel** recebe e distribui as ordens às prestadoras e aos demais agentes de conexão, e o **CGI.br** recebe as ordens relacionadas à resolução de nomes sob o domínio **‘.br’**.",
+      "**Art. 36-A** (incluído pela **Lei 15.504/2026**): os valores das multas vão, por **cinco anos**, para o **Fundo Nacional para a Criança e o Adolescente**, para uso em políticas e projetos de proteção de crianças e adolescentes."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "atencao",
+     "titulo": "Quem faz o quê nas sanções",
+     "paragrafos": [
+      "**Advertência e multa**: ANPD (autoridade administrativa). **Suspensão e proibição**: **Poder Judiciário**. **Receber e distribuir a ordem de bloqueio**: **Anatel** e **CGI.br** (para o ‘.br’). Questões gostam de inverter esses papéis."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "Observação sobre o texto do art. 36-A: a versão trazida pela **Medida Provisória 1.318/2025** (com vigência encerrada) foi substituída pela redação da **Lei 15.504/2026**. O conteúdo, em essência, é o mesmo: multas para o Fundo Nacional para a Criança e o Adolescente, por cinco anos."
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-03",
+      "q-eca-5-04",
+      "q-eca-5-05",
+      "q-eca-5-06",
+      "q-eca-5-10",
+      "q-eca-5-14",
+      "q-eca-5-16"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Disposições finais (arts. 37 a 41-A)",
+   "blocos": [
+    {
+     "t": "lista",
+     "itens": [
+      "**Art. 37**: o Poder Executivo regulamentará a lei, no que couber, **sem** autorizar vigilância massiva.",
+      "**Art. 38**: **embalagens** de equipamentos eletrônicos de uso pessoal que permitam acesso à internet, fabricados no Brasil ou importados, devem ter **adesivo em português** alertando os pais sobre a necessidade de proteger crianças e adolescentes de sites impróprios, nos termos de regulamentação. O **Decreto (art. 50)** estabeleceu regra provisória: até a regulamentação da ANPD, fabricantes e importadores de equipamentos **exclusivamente direcionados a crianças e adolescentes** devem incluir a mensagem na embalagem no prazo de **trinta dias** da publicação do decreto.",
+      "**Art. 40**: os fornecedores devem manter **representante legal no País**, com poderes para receber citações, intimações e notificações, responder perante os Poderes e assumir, em nome da empresa estrangeira, as responsabilidades.",
+      "**Art. 41-A**: a lei entra em vigor em **17 de março de 2026** (redação da Lei 15.352/2026)."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Estrangeiras",
+     "paragrafos": [
+      "Três regras ligadas a empresas estrangeiras: **aplicação independente da localização** (art. 1º), **filial responde solidariamente** pela multa (art. 35, § 2º) e **representante legal no País** (art. 40)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-5-12"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Outros pontos do Decreto 12.880/2026 que valem a leitura",
+   "blocos": [
+    {
+     "t": "lista",
+     "itens": [
+      "**Arts. 3º a 8º**: criam a **Política Nacional de Promoção e Proteção dos Direitos da Criança e do Adolescente no Ambiente Digital**, com princípios, objetivos e instrumentos (plano trienal de um comitê intersetorial, articulação com a Estratégia Brasileira de Educação Midiática, entre outros).",
+      "**Art. 49**: a ANPD define as **etapas de implementação** das soluções de aferição de idade, estimulando um ecossistema de soluções públicas e privadas **interoperáveis, confiáveis e eficazes**, com **abordagem responsiva**.",
+      "**Art. 51**: até aprovar a estrutura do Centro Nacional de Triagem, a Polícia Federal terá apoio do Ministério da Justiça e Segurança Pública, por força-tarefa.",
+      "**Art. 52**: até a regulamentação do art. 44, a ANPD pode **habilitar provisoriamente** entidades de defesa de direitos de crianças e adolescentes, como as que participam do **Conanda** ou da Comissão Intersetorial de Enfrentamento da Violência Sexual."
+     ]
+    }
+   ]
+  }
+ ],
+ "fechamento": {
+  "checklist": [
+   "Dizer quem recebe os relatórios de violações graves e o que são ‘falha reincidente’ e ‘falha isolada’.",
+   "Explicar a retirada **sem ordem judicial** e quem pode pedi-la; lembrar que denúncia anônima é vedada.",
+   "Recitar os números do art. 31 (1 milhão, semestral) e do art. 35 (30 dias, 10%, R$ 10–1.000, R$ 50 mi).",
+   "Dizer **quem aplica** cada sanção e o papel da Anatel e do CGI.br no bloqueio."
+  ],
+  "cartoes": true
+ },
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025, arts. 27 a 41-A (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.622/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026, arts. 3º a 8º, 36 a 52 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ]
+}

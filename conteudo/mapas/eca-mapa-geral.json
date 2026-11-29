@@ -1,0 +1,327 @@
+{
+ "id": "eca-mapa-geral",
+ "modulo": "eca-digital",
+ "ordem": 1,
+ "titulo": "Mapa mental: ECA Digital (Lei 15.211/2025)",
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ],
+ "raiz": {
+  "t": "ECA Digital — Lei 15.211/2025",
+  "nota": "Estatuto Digital da Criança e do Adolescente. Em vigor desde 17/03/2026.",
+  "filhos": [
+   {
+    "t": "Alcance (arts. 1º e 2º)",
+    "filhos": [
+     {
+      "t": "Direcionado OU de acesso provável",
+      "nota": "independe da localização do fornecedor"
+     },
+     {
+      "t": "Acesso provável = A-F-R",
+      "filhos": [
+       {
+        "t": "Atratividade"
+       },
+       {
+        "t": "Facilidade de acesso"
+       },
+       {
+        "t": "Risco (privacidade, segurança, desenvolvimento)"
+       }
+      ]
+     },
+     {
+      "t": "Conceitos-chave",
+      "filhos": [
+       {
+        "t": "Perfilamento (automatizado ou não)"
+       },
+       {
+        "t": "Loot box (paga, aleatória)"
+       },
+       {
+        "t": "Monetização x impulsionamento"
+       },
+       {
+        "t": "Controle editorial (sem seleção automatizada)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Princípios (arts. 3º e 4º)",
+    "filhos": [
+     {
+      "t": "Proteção prioritária + melhor interesse"
+     },
+     {
+      "t": "Nível elevado de privacidade, dados e segurança (ECA + LGPD)"
+     },
+     {
+      "t": "Pais: cuidado ativo e contínuo"
+     },
+     {
+      "t": "9 fundamentos",
+      "nota": "proteção integral, prevalência dos interesses, desenvolvimento biopsicossocial, segurança, autonomia progressiva, anti-exploração comercial, estatuto da pessoa com deficiência, educação digital, transparência de dados"
+     }
+    ]
+   },
+   {
+    "t": "Deveres gerais (arts. 5º a 8º)",
+    "filhos": [
+     {
+      "t": "PPIS",
+      "nota": "Prevenção, Proteção, Informação, Segurança"
+     },
+     {
+      "t": "6 riscos a prevenir (art. 6º)",
+      "filhos": [
+       {
+        "t": "Exploração e abuso sexual"
+       },
+       {
+        "t": "Violência, bullying e assédio"
+       },
+       {
+        "t": "Danos à saúde (suicídio, automutilação…)"
+       },
+       {
+        "t": "Jogos de azar, tabaco, álcool, narcóticos"
+       },
+       {
+        "t": "Publicidade predatória"
+       },
+       {
+        "t": "Pornografia"
+       }
+      ]
+     },
+     {
+      "t": "Privacidade por padrão (art. 7º)",
+      "nota": "modelo mais protetivo já na configuração inicial"
+     },
+     {
+      "t": "5 deveres (art. 8º)",
+      "nota": "riscos, avaliar conteúdo, impedir acesso ilegal, evitar uso compulsivo, informar faixa etária"
+     },
+     {
+      "t": "Decreto 12.880",
+      "filhos": [
+       {
+        "t": "Uso excessivo: 4 mecanismos (art. 9º)"
+       },
+       {
+        "t": "Práticas manipulativas / dark patterns (art. 10)"
+       },
+       {
+        "t": "IA conversacional: 4 deveres (art. 11)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Idade e conteúdo (arts. 9º a 15)",
+    "filhos": [
+     {
+      "t": "Impróprio/inadequado x proibido",
+      "filhos": [
+       {
+        "t": "Impróprio: classificação + segurança por padrão + supervisão parental (cumulativos)"
+       },
+       {
+        "t": "Proibido: verificação eficaz + impedir acesso (11 categorias)"
+       }
+      ]
+     },
+     {
+      "t": "Verificação a cada acesso; vedada autodeclaração (art. 9º, § 1º)"
+     },
+     {
+      "t": "Aferição x verificação x sinal x autodeclaração",
+      "nota": "aferição é o gênero; verificação tem alto grau de confiabilidade"
+     },
+     {
+      "t": "Lojas e sistemas operacionais (art. 12)",
+      "filhos": [
+       {
+        "t": "Aferir idade de forma proporcional e auditável"
+       },
+       {
+        "t": "Supervisão parental voluntária"
+       },
+       {
+        "t": "API de sinal de idade (minimização)"
+       },
+       {
+        "t": "Download: consentimento dos pais; silêncio não vale"
+       }
+      ]
+     },
+     {
+      "t": "Dados da verificação só para verificar (art. 13)"
+     },
+     {
+      "t": "Responsabilidade solidária da cadeia (art. 15)"
+     }
+    ]
+   },
+   {
+    "t": "Supervisão parental (arts. 16 a 18)",
+    "filhos": [
+     {
+      "t": "Informação sobre riscos + relatório de impacto sob requisição (art. 16)"
+     },
+     {
+      "t": "Ferramentas acessíveis, aviso claro, limitar tempo (art. 17)"
+     },
+     {
+      "t": "9 garantias mínimas no padrão (art. 17, § 4º)",
+      "nota": "inclui recomendação desativável, geolocalização restrita, revisão de IA"
+     },
+     {
+      "t": "6 poderes dos pais (art. 18)",
+      "nota": "inclui restringir compras e ver perfis de adultos"
+     },
+     {
+      "t": "Vedado manipular interfaces (art. 18, § 2º)"
+     }
+    ]
+   },
+   {
+    "t": "Setores específicos",
+    "filhos": [
+     {
+      "t": "Monitoramento infantil (art. 19)",
+      "nota": "inviolabilidade + informar a criança"
+     },
+     {
+      "t": "Jogos (arts. 20 e 21)",
+      "filhos": [
+       {
+        "t": "Loot box vedada"
+       },
+       {
+        "t": "Interação limitada por padrão"
+       }
+      ]
+     },
+     {
+      "t": "Publicidade (arts. 22 e 23)",
+      "filhos": [
+       {
+        "t": "Vedados: perfilamento, análise emocional, RA, RE, RV"
+       },
+       {
+        "t": "Vedado monetizar/impulsionar conteúdo erotizado"
+       }
+      ]
+     },
+     {
+      "t": "Redes sociais (arts. 24 a 26)",
+      "filhos": [
+       {
+        "t": "Até 16 anos: conta vinculada ao responsável"
+       },
+       {
+        "t": "Suspender conta com indício de idade irregular + recurso"
+       },
+       {
+        "t": "Vedado perfil comportamental para publicidade"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Violações e denúncia (arts. 27 a 33)",
+    "filhos": [
+     {
+      "t": "Remover e comunicar: exploração, abuso sexual, sequestro, aliciamento (art. 27)"
+     },
+     {
+      "t": "Relatórios → Polícia Federal / Centro Nacional de Triagem"
+     },
+     {
+      "t": "Retirada sem ordem judicial (art. 29)",
+      "nota": "denúncia da vítima, MP, polícia ou entidade habilitada; anônima vedada"
+     },
+     {
+      "t": "Contestação do usuário (art. 30)"
+     },
+     {
+      "t": "Transparência: >1 milhão de usuários, relatório semestral (art. 31)"
+     },
+     {
+      "t": "Uso abusivo da denúncia (arts. 32 e 33)"
+     }
+    ]
+   },
+   {
+    "t": "Governança e sanções (arts. 34 a 41-A)",
+    "filhos": [
+     {
+      "t": "ANPD fiscaliza e regulamenta (art. 34)",
+      "nota": "sem vigilância massiva; abordagem responsiva"
+     },
+     {
+      "t": "Sanções (art. 35)",
+      "filhos": [
+       {
+        "t": "I Advertência (até 30 dias) — ANPD"
+       },
+       {
+        "t": "II Multa (até 10% ou R$ 10–1.000 por usuário; teto R$ 50 mi) — ANPD"
+       },
+       {
+        "t": "III Suspensão — Judiciário"
+       },
+       {
+        "t": "IV Proibição — Judiciário"
+       }
+      ]
+     },
+     {
+      "t": "Bloqueio: Anatel e CGI.br (Decreto 12.622)"
+     },
+     {
+      "t": "Multas → Fundo Nacional da Criança e do Adolescente por 5 anos (art. 36-A)"
+     },
+     {
+      "t": "Representante legal no País (art. 40)"
+     },
+     {
+      "t": "Proporcionalidade por porte e interferência (art. 39)"
+     }
+    ]
+   },
+   {
+    "t": "Regulamentos",
+    "filhos": [
+     {
+      "t": "Decreto 12.622/2025",
+      "nota": "designa a ANPD; Anatel/CGI.br recebem ordens de bloqueio"
+     },
+     {
+      "t": "Decreto 12.880/2026",
+      "nota": "regulamenta a lei; Política Nacional; Centro Nacional de Triagem (PF)"
+     },
+     {
+      "t": "Lei 15.352/2026",
+      "nota": "fixou a vigência em 17/03/2026"
+     }
+    ]
+   }
+  ]
+ },
+ "lei": "l15211"
+}

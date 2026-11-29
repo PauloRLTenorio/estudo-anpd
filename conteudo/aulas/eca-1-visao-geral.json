@@ -1,0 +1,367 @@
+{
+ "id": "eca-1-visao-geral",
+ "modulo": "eca-digital",
+ "ordem": 1,
+ "titulo": "1. Visão geral: o que é, a quem se aplica e quem fiscaliza",
+ "tempo": 18,
+ "lei": "l15211",
+ "resumo": "A lei em uma página: objetivo, vigência, alcance (arts. 1º e 2º), princípios (arts. 3º e 4º) e a autoridade responsável. É a base para entender todas as outras aulas.",
+ "em30": [
+  "**ECA Digital** = Lei 15.211/2025: protege crianças e adolescentes na internet **obrigando as empresas** a projetar produtos seguros.",
+  "Vale para produto **direcionado** a eles **ou de acesso provável** por eles, mesmo de empresa estrangeira (art. 1º).",
+  "A **ANPD** é a autoridade: regulamenta, fiscaliza e aplica advertência e multa. Em vigor desde **17/03/2026**."
+ ],
+ "porqueANPD": "A ANPD passou a ser, além da autoridade da LGPD, a autoridade do ECA Digital. Na prática, o especialista vai olhar para produtos reais (aplicativos, jogos, redes sociais, lojas de aplicativos) e responder: isso é ‘de acesso provável’ por menores? Quais dados estão sendo tratados? A configuração padrão protege? Entender o **alcance** da lei é o primeiro passo de qualquer fiscalização.",
+ "passos": [
+  {
+   "titulo": "O que é o ECA Digital",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O **ECA Digital** é o apelido da **Lei nº 15.211, de 17 de setembro de 2025**, cuja ementa a chama de **Estatuto Digital da Criança e do Adolescente**. Ela **dispõe sobre a proteção de crianças e adolescentes em ambientes digitais**."
+    },
+    {
+     "t": "p",
+     "texto": "Pense nela como o ‘cinto de segurança’ da internet para menores de 18 anos: em vez de deixar toda a responsabilidade com os pais, a lei **obriga as empresas** (os *fornecedores* de produtos e serviços digitais) a projetarem seus produtos já pensando na proteção de crianças e adolescentes, e **cria uma autoridade** para fiscalizar."
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Datas que a banca gosta de cobrar",
+     "itens": [
+      "**17/09/2025**: data da lei (publicada em edição extra do DOU nesse dia).",
+      "**17/03/2026**: data em que a lei **entrou em vigor** (art. 41-A, incluído pela Lei nº 15.352/2026). A redação original da Medida Provisória nº 1.319/2025 falava em ‘seis meses após a publicação’, e a Lei 15.352/2026 fixou a data certa.",
+      "**18/03/2026**: Decreto nº 12.880, que regulamenta a lei (um dia depois de ela entrar em vigor)."
+     ]
+    },
+    {
+     "t": "lei",
+     "ref": "Art. 1º (caput)",
+     "texto": "Esta Lei dispõe sobre a proteção de crianças e de adolescentes em ambientes digitais e aplica-se a todo produto ou serviço de tecnologia da informação direcionado a crianças e a adolescentes no País ou de acesso provável por eles, independentemente de sua localização, desenvolvimento, fabricação, oferta, comercialização e operação."
+    },
+    {
+     "t": "svg",
+     "arquivo": "linha-do-tempo.svg",
+     "alt": "Linha do tempo: 17/09/2025 lei e Decreto 12.622; 17/03/2026 vigência; 18/03/2026 Decreto 12.880",
+     "legenda": "As três datas que mais caem. Note que o decreto regulamentador veio um dia depois de a lei entrar em vigor."
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-1-09"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "A quem a lei se aplica (art. 1º)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 1º usa **dois critérios alternativos** para dizer que um produto ou serviço digital está dentro da lei:"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Direcionado** a crianças e adolescentes no País; **ou**",
+      "de **acesso provável** por eles (mesmo que não tenha sido feito para eles)."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "E o **‘independentemente de sua localização’** é importante: a empresa pode estar no exterior, desenvolver, fabricar, vender e operar o produto fora do Brasil. Se o produto é direcionado ao público infantojuvenil no País ou de acesso provável por ele, a lei alcança."
+    },
+    {
+     "t": "h3",
+     "texto": "O que é ‘acesso provável’ (parágrafo único do art. 1º)"
+    },
+    {
+     "t": "p",
+     "texto": "A lei não deixa o conceito em aberto. Enumera três situações:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Inciso",
+      "Situação",
+      "Ideia-chave"
+     ],
+     "linhas": [
+      [
+       "I",
+       "Suficiente probabilidade de uso e atratividade do produto ou serviço por crianças e adolescentes",
+       "**Atratividade** (eles usariam e gostariam)"
+      ],
+      [
+       "II",
+       "Considerável facilidade de acesso e utilização por eles",
+       "**Facilidade** (é simples chegar e usar)"
+      ],
+      [
+       "III",
+       "Significativo grau de risco à privacidade, à segurança ou ao desenvolvimento biopsicossocial, especialmente em produtos de interação social e compartilhamento de informações em larga escala",
+       "**Risco** (o dano potencial é relevante)"
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Memorize: A-F-R",
+     "paragrafos": [
+      "**A**tratividade, **F**acilidade, **R**isco. Os três pontos do ‘acesso provável’. Na prova, atenção a questões que troquem um desses termos (por exemplo, trocar ‘risco’ por ‘gratuidade’ ou ‘faixa etária do cadastro’)."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "exemplo",
+     "titulo": "Exemplo ilustrativo (não está na lei)",
+     "paragrafos": [
+      "Uma rede social diz em seus termos de uso que é para maiores de 18 anos, mas é popular entre adolescentes, fácil de baixar e permite conversar com desconhecidos. Pelos critérios acima, ela pode ser de ‘acesso provável’ por adolescentes, e o aviso nos termos de uso não basta para afastar a lei."
+     ]
+    },
+    {
+     "t": "caso",
+     "titulo": "o aplicativo ‘Ritmo’",
+     "cenario": "O ‘Ritmo’ é um aplicativo de vídeos curtos de uma empresa sediada em outro país. Os termos de uso dizem ‘18+’, mas os vídeos mais virais são de dança e desafios populares entre 12 e 16 anos, o cadastro leva 30 segundos e há mensagens privadas entre desconhecidos.",
+     "pergunta": "A Lei 15.211 se aplica ao ‘Ritmo’? Quais critérios do art. 1º, parágrafo único, você usaria?",
+     "resposta": [
+      "**Sim, em tese.** O aplicativo é de **acesso provável** por adolescentes, mesmo sem ser ‘direcionado’ a eles, e a empresa estar no exterior **não afasta** a lei (art. 1º, caput).",
+      "Critérios: **I** (probabilidade de uso e atratividade: conteúdo popular entre 12 e 16 anos), **II** (facilidade: cadastro rápido) e **III** (risco: interação social com desconhecidos).",
+      "O ‘18+’ nos termos de uso é só uma declaração. A análise parte de **critérios objetivos do produto**, e não do rótulo."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-1-01",
+      "q-eca-1-13",
+      "q-eca-1-02",
+      "q-eca-1-03"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "O dicionário da lei (art. 2º)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 2º traz 12 definições. Várias reaparecem em questões porque a banca troca o conceito de um pelo de outro. Veja os principais:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Termo (inciso)",
+      "Em palavras simples"
+     ],
+     "linhas": [
+      [
+       "**Produto ou serviço de TI** (I)",
+       "Fornecido a distância, por meio eletrônico, a pedido do usuário: aplicativos, programas, sistemas operacionais, **lojas de aplicações**, **jogos eletrônicos** conectados à internet."
+      ],
+      [
+       "**Monitoramento infantil** (II)",
+       "Produto ou serviço para os **pais ou responsáveis** acompanharem o que a criança faz, a partir de imagens, sons, localização, atividade ou outros dados."
+      ],
+      [
+       "**Rede social** (III)",
+       "Aplicação cuja **principal finalidade** é o compartilhamento e a disseminação de opiniões e informações (texto, imagem, som, audiovisual) em uma plataforma, com contas conectadas e **conexão entre usuários**."
+      ],
+      [
+       "**Caixa de recompensa / loot box** (IV)",
+       "Função de jogo em que o jogador **paga** por itens virtuais ou vantagens **aleatórios**, sem saber o conteúdo nem ter garantia de utilidade."
+      ],
+      [
+       "**Perfilamento** (V)",
+       "Qualquer tratamento de dados pessoais, **automatizado ou não**, para avaliar aspectos de uma pessoa e **classificá-la em grupo ou perfil**, fazendo inferências sobre comportamento, situação econômica, saúde, preferências, localização etc."
+      ],
+      [
+       "**Loja de aplicações** (VI)",
+       "Aplicação que **distribui e facilita o download** de outras aplicações."
+      ],
+      [
+       "**Sistema operacional** (VII)",
+       "Software que controla as funções básicas de um hardware ou software e permite que outros programas rodem."
+      ],
+      [
+       "**Supervisão parental** (VIII)",
+       "Conjunto de configurações, ferramentas e salvaguardas tecnológicas para os pais **supervisionar, limitar e gerenciar** o uso, o conteúdo acessado e o tratamento de dados."
+      ],
+      [
+       "**Serviço com controle editorial** (IX)",
+       "Aplicação cuja finalidade principal é disponibilizar conteúdos **previamente selecionados, sem meios automatizados de seleção**, por agente econômico responsável."
+      ],
+      [
+       "**Autoridade administrativa autônoma** (X)",
+       "Entidade pública criada por lei que zela pela aplicação da lei, fiscaliza em todo o território e **edita regulamentos**; deve observar, no processo decisório, o **Capítulo I da Lei 13.848/2019** (lei das agências reguladoras)."
+      ],
+      [
+       "**Monetização** (XI)",
+       "Remuneração **direta ou indireta** do usuário pela publicação, exibição ou distribuição de conteúdo: visualizações, assinaturas, doações, patrocínios, publicidade, venda de produtos."
+      ],
+      [
+       "**Impulsionamento** (XII)",
+       "Ampliação **artificial** do alcance, da visibilidade ou da priorização de conteúdo **mediante pagamento** ou valor estimável em dinheiro."
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "atencao",
+     "titulo": "Pegadinhas do dicionário",
+     "itens": [
+      "**Perfilamento** vale para tratamento **automatizado ou não**. Não é só algoritmo.",
+      "**Monetização** inclui remuneração **indireta**, como publicidade e patrocínios.",
+      "**Impulsionamento** exige **pagamento** (ou valor estimável em dinheiro). Alcance artificial sem pagamento não se encaixa nesse conceito.",
+      "**Serviço com controle editorial** é de conteúdo **selecionado sem automação**. Um feed de recomendação por algoritmo não é controle editorial."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Conceitos emprestados de outras leis (art. 2º, §§ 1º e 2º)"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**Criança** e **adolescente**: valem os conceitos do **art. 2º do ECA (Lei 8.069/1990)**. Pelo ECA, criança é quem tem até 12 anos incompletos, e adolescente, entre 12 e 18 anos.",
+      "**Internet, aplicações de internet e terminal**: valem os conceitos do **art. 5º do Marco Civil da Internet (Lei 12.965/2014)**.",
+      "**Ficam de fora** do conceito de produto ou serviço de TI as funcionalidades essenciais ao funcionamento da internet, como os **protocolos e padrões técnicos abertos e comuns** que permitem a interconexão das redes (§ 2º)."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "anpd",
+     "titulo": "Na prática da ANPD: o dicionário vira régua",
+     "paragrafos": [
+      "Quando você ler uma política de privacidade ou um relatório de impacto, o **dicionário do art. 2º** diz o que é ‘perfilamento’, ‘monetização’ ou ‘rede social’. Se o fornecedor usa outro conceito, é você quem confere se o produto se enquadra no conceito **da lei**."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-1-05",
+      "q-eca-1-06",
+      "q-eca-1-07"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Princípios e fundamentos (arts. 3º e 4º)",
+   "blocos": [
+    {
+     "t": "caixa",
+     "tipo": "analogia",
+     "titulo": "Pense assim",
+     "paragrafos": [
+      "É como a regra de segurança de brinquedos: o **fabricante** é quem precisa testar e garantir que o produto é seguro. Os pais continuam brincando junto, supervisionando (art. 3º, parágrafo único), mas a lei **não transfere** toda a responsabilidade para eles."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O art. 3º é a ‘frase-mãe’ da lei. Todo produto ou serviço direcionado a crianças e adolescentes, ou de acesso provável por eles, deve:"
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "garantir **proteção prioritária** desses usuários;",
+      "ter como parâmetro o seu **melhor interesse**;",
+      "contar com medidas **adequadas e proporcionais** para assegurar nível **elevado** de **privacidade, proteção de dados e segurança**, nos termos do **ECA** e da **LGPD**."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O **parágrafo único** lembra que a criança e o adolescente têm direito de ser **educados, orientados e acompanhados pelos pais** quanto ao uso da internet, e que aos pais incumbe o **cuidado ativo e contínuo**, usando ferramentas de supervisão parental adequadas à idade. Ou seja: a lei **não tira a responsabilidade dos pais**, ela **soma** o dever das empresas."
+    },
+    {
+     "t": "h3",
+     "texto": "Fundamentos do uso por crianças e adolescentes (art. 4º)"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "garantia de sua **proteção integral**;",
+      "**prevalência absoluta** de seus interesses;",
+      "condição peculiar de pessoa em **desenvolvimento biopsicossocial**;",
+      "segurança contra intimidação, exploração, abuso, ameaça e outras formas de **violência**;",
+      "respeito à **autonomia e ao desenvolvimento progressivo**;",
+      "proteção contra a **exploração comercial**;",
+      "observância dos princípios do **Estatuto da Pessoa com Deficiência** (Lei 13.146/2015);",
+      "promoção da **educação digital**, com foco em cidadania e senso crítico;",
+      "**transparência e responsabilidade** no tratamento de dados pessoais de crianças e adolescentes."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Como decorar o art. 4º",
+     "paragrafos": [
+      "Agrupe em quatro ideias: **proteção** (I, II, III, IV), **autonomia progressiva** (V), **anti-exploração comercial** (VI) e **educação, inclusão e transparência** (VII, VIII, IX). Em prova, o erro típico é trocar ‘proteção integral’ por ‘proteção parcial’ ou inserir um fundamento que não existe (por exemplo, ‘livre iniciativa irrestrita’)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-1-11"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Quem fiscaliza: a ANPD",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "A lei fala em **‘autoridade administrativa autônoma de proteção dos direitos de crianças e de adolescentes no ambiente digital’**, sem dizer o nome. Quem foi escolhida? O **Decreto nº 12.622, de 17/09/2025**, no mesmo dia da lei, designou a **Agência Nacional de Proteção de Dados (ANPD)**."
+    },
+    {
+     "t": "lei",
+     "ref": "Decreto 12.622/2025, art. 2º",
+     "texto": "A ANPD fica designada como a autoridade administrativa autônoma de proteção dos direitos de crianças e de adolescentes no ambiente digital, nos termos do disposto no art. 2º, caput, inciso X, da Lei nº 15.211, de 17 de setembro de 2025."
+    },
+    {
+     "t": "p",
+     "texto": "Depois, o **Decreto nº 12.880/2026** reforçou: compete à ANPD a **regulamentação e a fiscalização** da lei, **sem prejuízo** das competências de outros órgãos do sistema de garantia de direitos (art. 1º, parágrafo único)."
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Uma frase para a prova",
+     "paragrafos": [
+      "A **ANPD** é a autoridade do ECA Digital: **edita normas complementares** e **fiscaliza em todo o território nacional** (art. 34 da lei) e aplica **advertência e multa** (art. 35, § 5º). Já **suspensão temporária** e **proibição de atividades** são aplicadas pelo **Poder Judiciário**."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-1-08"
+     ]
+    }
+   ]
+  }
+ ],
+ "fechamento": {
+  "checklist": [
+   "Explicar o que é o ECA Digital e quando entrou em vigor (17/03/2026).",
+   "Dizer os dois critérios do art. 1º (direcionado **ou** acesso provável) e as 3 situações de acesso provável (A-F-R).",
+   "Diferenciar **perfilamento**, **monetização** e **impulsionamento**.",
+   "Dizer quem é a autoridade (ANPD) e o que ela aplica (advertência e multa)."
+  ],
+  "cartoes": true
+ },
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.622/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ]
+}

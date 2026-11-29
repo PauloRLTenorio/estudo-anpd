@@ -1,0 +1,319 @@
+{
+ "id": "eca-2-deveres-gerais",
+ "modulo": "eca-digital",
+ "ordem": 2,
+ "titulo": "2. Deveres gerais dos fornecedores: prevenção, privacidade por padrão e design seguro",
+ "tempo": 19,
+ "lei": "l15211",
+ "resumo": "Arts. 5º a 8º da lei e arts. 9º a 11 do Decreto 12.880/2026: os riscos que devem ser prevenidos, o modelo ‘mais protetivo por padrão’, o combate ao uso compulsivo e as regras para inteligência artificial conversacional.",
+ "em30": [
+  "Quatro deveres gerais (**PPIS**): **P**revenção, **P**roteção, **I**nformação e **S**egurança (art. 5º).",
+  "O padrão é sempre o **mais protetivo** (privacidade por padrão, art. 7º); há **6 riscos** a prevenir (art. 6º) e **5 deveres** no art. 8º.",
+  "Decreto 12.880: **uso compulsivo** (4 mecanismos), **dark patterns** e **IA conversacional** (4 deveres)."
+ ],
+ "porqueANPD": "Aqui está a ponte entre **lei e TI**: privacidade por padrão, desenho de interfaces, recomendação algorítmica e IA conversacional são **decisões técnicas**. O especialista da ANPD precisa ler o produto (configurações iniciais, fluxos, notificações, comportamento do assistente) e dizer se ele cumpre a lei.",
+ "passos": [
+  {
+   "titulo": "Os quatro deveres do art. 5º",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 5º diz que os produtos e serviços direcionados a crianças e adolescentes, ou de acesso provável por eles, devem observar **deveres de prevenção, de proteção, de informação e de segurança**, em conformidade com o **melhor interesse** e a **proteção integral, especial e prioritária**. Os deveres vêm também do **Código de Defesa do Consumidor (Lei 8.078/1990)** e do **ECA (Lei 8.069/1990)**."
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "PPIS",
+     "paragrafos": [
+      "**P**revenção, **P**roteção, **I**nformação e **S**egurança. Quatro deveres, nessa ordem de ideias: evitar o dano, proteger, avisar claramente e garantir a segurança técnica."
+     ]
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 1º**: os fornecedores devem adotar **medidas técnicas adequadas**, inclusive mecanismos de segurança **amplamente reconhecidos**, que permitam à família e aos responsáveis **prevenir o acesso e o uso inadequado**.",
+      "**§ 2º** define **melhor interesse** para os fins da lei: proteção da **privacidade, segurança, saúde mental e física, acesso à informação, liberdade de participação na sociedade, acesso significativo às tecnologias digitais e bem-estar**.",
+      "**§ 3º**: a autoridade (ANPD) pode emitir **recomendações e orientações** sobre as práticas relevantes, considerando **assimetrias regulatórias**, funcionalidades, nível de risco, evolução tecnológica e padrões técnicos."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "atencao",
+     "titulo": "Cuidado",
+     "paragrafos": [
+      "O § 2º **não** define melhor interesse como ‘o que os pais decidirem’ nem como ‘o que a empresa julgar conveniente’. É uma lista objetiva de bens protegidos. E o § 3º fala em **recomendações e orientações**, não em sanção."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-2-09"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Os seis riscos que devem ser prevenidos (art. 6º)",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 6º manda tomar **medidas razoáveis desde a concepção e ao longo da operação** das aplicações, para **prevenir e mitigar riscos de acesso, exposição, recomendação ou facilitação de contato** com seis categorias de conteúdo, produto ou prática:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Inciso",
+      "Risco",
+      "Exemplos (conforme o texto ou ilustrativos)"
+     ],
+     "linhas": [
+      [
+       "I",
+       "Exploração e abuso sexual",
+       "—"
+      ],
+      [
+       "II",
+       "Violência física, intimidação sistemática virtual e assédio",
+       "Bullying e cyberbullying"
+      ],
+      [
+       "III",
+       "Indução, incitação ou auxílio a práticas que levem a danos à saúde física ou mental",
+       "Dependência química, autodiagnóstico, automedicação, automutilação e suicídio"
+      ],
+      [
+       "IV",
+       "Promoção e comercialização de produtos proibidos para menores",
+       "Jogos de azar, apostas de quota fixa, loterias, tabaco, bebidas alcoólicas, narcóticos"
+      ],
+      [
+       "V",
+       "Práticas publicitárias predatórias, injustas ou enganosas",
+       "Práticas que causam dano financeiro"
+      ],
+      [
+       "VI",
+       "Conteúdo pornográfico",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Quatro verbos do caput",
+     "paragrafos": [
+      "A banca pode trocar os verbos. O texto fala em risco de **acesso, exposição, recomendação ou facilitação de contato**. Perceba que **‘recomendação’** mostra que o algoritmo que sugere conteúdo também responde, não só o conteúdo em si."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "**§ 1º**: o art. 6º **não exime** os pais e responsáveis legais, quem se beneficia financeiramente da produção ou distribuição de imagens de crianças e adolescentes, nem as autoridades administrativas, judiciárias e policiais de agir. Ou seja, **a responsabilidade é compartilhada**."
+    },
+    {
+     "t": "p",
+     "texto": "**§ 2º**: entre as medidas de prevenção estão **políticas claras e eficazes contra a intimidação sistemática virtual** e outras formas de assédio, com **apoio às vítimas**, e **programas educativos de conscientização** para crianças, adolescentes, pais, educadores, funcionários e equipes de suporte, nos termos de regulamento."
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-2-03",
+      "q-eca-2-04"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Privacidade por padrão (art. 7º)",
+   "blocos": [
+    {
+     "t": "lei",
+     "ref": "Art. 7º, caput",
+     "texto": "Os fornecedores de produtos ou serviços de tecnologia da informação direcionados a crianças e a adolescentes ou de acesso provável por eles deverão, desde a concepção de seus produtos e serviços, garantir, por padrão, a configuração no modelo mais protetivo disponível em relação à privacidade e à proteção de dados pessoais, considerados a autonomia e o desenvolvimento progressivo do indivíduo e justificado o melhor interesse da criança e do adolescente."
+    },
+    {
+     "t": "p",
+     "texto": "Em inglês técnico: **privacy by design e privacy by default**. Quando a criança ou os pais abrem o produto pela primeira vez, ele já vem na **configuração mais protetiva**. Quem quiser trocar por algo **menos protetivo** deve receber **informações claras, acessíveis e adequadas** para fazer uma escolha informada (§ 1º)."
+    },
+    {
+     "t": "lista",
+     "itens": [
+      "**§ 1º**: operar, por padrão, com o **grau mais elevado** de proteção da privacidade e dos dados; **é obrigatório** informar com clareza sobre eventual adoção de configurações menos protetivas.",
+      "**§ 2º**: abster-se de tratar dados pessoais de forma que **cause, facilite ou contribua para a violação** da privacidade ou de outros direitos, observados os **princípios do art. 6º da LGPD** e o melhor interesse."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "atencao",
+     "titulo": "Pegadinha clássica",
+     "paragrafos": [
+      "Se a questão disser que a lei permite que o produto venha, **por padrão**, com a configuração **menos** protetiva, desde que o usuário possa ativar a mais protetiva depois, está **errada**. A regra é o contrário: o **padrão** já é o **mais protetivo**."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "analogia",
+     "titulo": "Pense assim",
+     "paragrafos": [
+      "É como uma casa com a **trava de segurança nas tomadas já instalada**: ninguém precisa lembrar de ligá-la. Se alguém quiser tirar, precisa saber o risco e escolher conscientemente (art. 7º, § 1º)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-2-01",
+      "q-eca-2-02"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Os cinco deveres do art. 8º",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O art. 8º lista cinco obrigações. Em linguagem direta, os fornecedores deverão:"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "fazer **gerenciamento de riscos** dos seus recursos, funcionalidades e sistemas e de seus impactos na **segurança e na saúde** de crianças e adolescentes;",
+      "**avaliar o conteúdo** disponibilizado, por faixa etária, para que seja compatível com a **classificação indicativa**;",
+      "oferecer sistemas e processos que **impeçam** que crianças e adolescentes **encontrem** conteúdos ilegais, pornográficos ou manifestamente inadequados à faixa etária;",
+      "desenvolver, desde a concepção, e adotar **por padrão** configurações que **evitem o uso compulsivo** do produto;",
+      "**informar extensivamente a todos os usuários** a **faixa etária indicada** do produto ou serviço, no momento do acesso, conforme a classificação indicativa."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "dica",
+     "titulo": "Gancho do inciso IV",
+     "paragrafos": [
+      "O **inciso IV (uso compulsivo)** é a base legal que o Decreto 12.880 detalha no art. 9º, listando os mecanismos que **incentivam** o uso compulsivo. Veja a próxima seção."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-2-07"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "O que o Decreto 12.880/2026 acrescenta (arts. 9º a 11)",
+   "blocos": [
+    {
+     "t": "h3",
+     "texto": "Art. 9º: uso excessivo, problemático ou compulsivo"
+    },
+    {
+     "t": "p",
+     "texto": "O decreto manda os fornecedores implementarem mecanismos para **evitar o uso excessivo, problemático ou compulsivo**, e define como **mecanismos de incentivo** a esse uso:"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "a **ocultação de pontos naturais de parada**;",
+      "o **acionamento de novos conteúdos sem solicitação** (ex.: reprodução automática);",
+      "a **oferta de recompensas pelo tempo de uso**;",
+      "o aparecimento de **notificações excessivas**."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "exemplo",
+     "titulo": "Reconhecendo na vida real",
+     "paragrafos": [
+      "Scroll infinito que esconde o ‘fim da página’, vídeo seguinte que toca sozinho, ‘sequência de dias’ que premia quem fica mais tempo e notificações insistentes: todos aparecem na lista do decreto."
+     ]
+    },
+    {
+     "t": "h3",
+     "texto": "Art. 10: práticas manipulativas, enganosas ou coercitivas"
+    },
+    {
+     "t": "p",
+     "texto": "A **ANPD regulamentará os requisitos mínimos de segurança por padrão** e atuará para coibir práticas **manipulativas, enganosas ou coercitivas**. O decreto define essas práticas como **arquiteturas de escolha, fluxos de interação ou funcionalidades** que tenham por **objetivo ou efeito** interferir na autonomia decisória do usuário ou explorar suas vulnerabilidades, **em particular as cognitivas e etárias**. É a base para combater os chamados *dark patterns* (padrões obscuros)."
+    },
+    {
+     "t": "p",
+     "texto": "Esse artigo conversa com o **art. 18, § 2º, da lei**, que **veda projetar, modificar ou manipular interfaces** com o objetivo ou efeito de comprometer a autonomia, a tomada de decisão ou a escolha do usuário, especialmente se isso enfraquecer a supervisão parental ou as salvaguardas."
+    },
+    {
+     "t": "h3",
+     "texto": "Art. 11: inteligência artificial conversacional"
+    },
+    {
+     "t": "p",
+     "texto": "Produtos e serviços direcionados a crianças e adolescentes (ou de acesso provável por eles) **capazes de gerar conteúdo e interagir a partir de instruções em linguagem natural**, incluindo **modelos de linguagem, agentes conversacionais e interfaces similares**, devem, na busca do melhor interesse:"
+    },
+    {
+     "t": "num",
+     "itens": [
+      "ser **transparentes** sobre o **caráter sintético e automatizado** da interação (a criança deve saber que fala com uma máquina);",
+      "**prevenir a manipulação comportamental**;",
+      "**avaliar o risco algorítmico** à segurança e à saúde;",
+      "implementar **salvaguardas** à proteção do desenvolvimento físico, mental e psicossocial."
+     ]
+    },
+    {
+     "t": "p",
+     "texto": "O parágrafo único completa: **a ANPD regulamentará e fiscalizará** esse artigo. Isso liga o ECA Digital ao tema de **IA e dados pessoais**, que a ANPD tende a cobrar com força."
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Em resumo",
+     "itens": [
+      "Lei art. 8º, IV → Decreto art. 9º: **uso compulsivo** (4 mecanismos).",
+      "Lei art. 18, § 2º → Decreto art. 10: **práticas manipulativas** (dark patterns).",
+      "Decreto art. 11: **IA conversacional** (4 deveres, com regulamentação e fiscalização pela ANPD)."
+     ]
+    },
+    {
+     "t": "caso",
+     "titulo": "o assistente de lição de casa",
+     "cenario": "Um aplicativo de reforço escolar inclui um assistente de IA que conversa por texto com alunos de 11 a 16 anos. O assistente tem nome humano, elogia o aluno ao fim de cada resposta e pergunta repetidamente ‘mais uma pergunta?’. O aplicativo envia notificações diárias: ‘sua sequência está em risco!’.",
+     "pergunta": "Quais dispositivos do Decreto 12.880/2026 estão em jogo?",
+     "resposta": [
+      "**Art. 11 (IA conversacional):** o assistente deve ser **transparente** sobre ser sintético e automatizado. Nome e comportamento de pessoa vão contra isso. Há ainda o dever de prevenir **manipulação comportamental** e avaliar o **risco algorítmico**.",
+      "**Art. 9º (uso excessivo):** ‘mais uma pergunta?’ repetido (novo conteúdo sem solicitação), recompensa pela sequência (recompensa pelo tempo de uso) e notificações em excesso estão no rol.",
+      "**Art. 10 (práticas manipulativas):** ‘sua sequência está em risco!’ pode explorar vulnerabilidades cognitivas e etárias, e o enquadramento depende do **efeito** da interface.",
+      "Quem regulamenta e fiscaliza: **ANPD** (art. 11, parágrafo único)."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-2-05",
+      "q-eca-2-11",
+      "q-eca-2-12",
+      "q-eca-2-08",
+      "q-eca-2-10"
+     ]
+    }
+   ]
+  }
+ ],
+ "fechamento": {
+  "checklist": [
+   "Recitar os quatro deveres (PPIS) e o conceito de melhor interesse (art. 5º, § 2º).",
+   "Listar os **6 riscos** do art. 6º e os 4 verbos do caput (acesso, exposição, **recomendação**, facilitação de contato).",
+   "Explicar ‘privacidade por padrão’ e por que o padrão **não** pode ser o menos protetivo.",
+   "Dizer os 4 mecanismos de uso excessivo e os 4 deveres da IA conversacional (Decreto)."
+  ],
+  "cartoes": true
+ },
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025, arts. 5º a 8º e 18 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026, arts. 9º a 11 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ]
+}

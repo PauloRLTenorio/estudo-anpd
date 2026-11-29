@@ -1,0 +1,343 @@
+{
+ "id": "eca-6-revisao-e-comparacoes",
+ "modulo": "eca-digital",
+ "ordem": 6,
+ "titulo": "6. Revisão: números, quem faz o quê e comparação com LGPD, ECA, CDC e Marco Civil",
+ "tempo": 16,
+ "lei": "l15211",
+ "resumo": "Aula de fechamento para revisar antes das questões: os números que mais caem, o quadro de competências de cada órgão e o mapa de ligações do ECA Digital com as outras leis.",
+ "em30": [
+  "Revise os **números**: 16 anos, 1 milhão, 30 dias, 10%, R$ 50 milhões, 5 anos, 11 proibidos.",
+  "Saiba **quem faz o quê**: ANPD, Judiciário, Anatel, CGI.br, Polícia Federal, MGI e Ministério da Justiça.",
+  "O ECA Digital conversa com **LGPD, ECA, CDC e Marco Civil**: a ANPD aplica as duas primeiras camadas juntas."
+ ],
+ "porqueANPD": "O trabalho (e a prova) cobram a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
+ "passos": [
+  {
+   "titulo": "Os números e as datas que mais caem",
+   "blocos": [
+    {
+     "t": "tabela",
+     "cab": [
+      "Número ou data",
+      "O que é",
+      "Onde está"
+     ],
+     "linhas": [
+      [
+       "**17/09/2025**",
+       "Data da Lei 15.211 (e do Decreto 12.622)",
+       "Lei; Decreto 12.622"
+      ],
+      [
+       "**17/03/2026**",
+       "Entrada em vigor da lei",
+       "Art. 41-A"
+      ],
+      [
+       "**18/03/2026**",
+       "Decreto 12.880 (regulamento)",
+       "Decreto 12.880"
+      ],
+      [
+       "**18 anos**",
+       "Conteúdo impróprio, inadequado ou proibido para **menores de 18**",
+       "Art. 9º"
+      ],
+      [
+       "**16 anos**",
+       "Contas até 16 anos vinculadas à conta de um responsável legal",
+       "Art. 24"
+      ],
+      [
+       "**1.000.000**",
+       "Usuários registrados na faixa etária que obrigam relatórios semestrais",
+       "Art. 31"
+      ],
+      [
+       "**Semestral**",
+       "Periodicidade dos relatórios de transparência",
+       "Art. 31"
+      ],
+      [
+       "**30 dias**",
+       "Prazo máximo da advertência para medidas corretivas",
+       "Art. 35, I"
+      ],
+      [
+       "**10%**",
+       "Teto da multa sobre o faturamento do grupo econômico no Brasil",
+       "Art. 35, II"
+      ],
+      [
+       "**R$ 10 a R$ 1.000**",
+       "Multa por usuário cadastrado, se não houver faturamento",
+       "Art. 35, II"
+      ],
+      [
+       "**R$ 50 milhões**",
+       "Limite total por infração",
+       "Art. 35, II"
+      ],
+      [
+       "**5 anos**",
+       "Destino das multas ao Fundo Nacional para a Criança e o Adolescente",
+       "Art. 36-A"
+      ],
+      [
+       "**11 incisos**",
+       "Conteúdos, produtos e serviços proibidos para menores",
+       "Decreto, art. 15, § 1º"
+      ],
+      [
+       "**4 mecanismos**",
+       "De incentivo ao uso excessivo (ocultar paradas, novo conteúdo sem pedir, recompensa por tempo, notificações excessivas)",
+       "Decreto, art. 9º"
+      ],
+      [
+       "**90 dias**",
+       "Prazo para aplicar a autorização judicial a conteúdo monetizado que explore imagem ou rotina de criança",
+       "Decreto, art. 34, § 2º"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Quem faz o quê",
+   "blocos": [
+    {
+     "t": "svg",
+     "arquivo": "quem-faz-o-que.svg",
+     "alt": "Quem faz o quê no ECA Digital",
+     "legenda": "A ANPD está no centro, mas depende de outros atores para bloquear, investigar e oferecer soluções públicas."
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Órgão ou ator",
+      "Papel no ECA Digital",
+      "Base"
+     ],
+     "linhas": [
+      [
+       "**ANPD**",
+       "Autoridade administrativa autônoma: **regulamenta, fiscaliza**, aplica **advertência e multa**, habilita entidades e instituições de pesquisa, disciplina a **certificação** de aferição de idade",
+       "Lei arts. 2º, X, 34, 35 § 5º; Decreto 12.622; Decreto 12.880 arts. 1º, 30, 44, 48"
+      ],
+      [
+       "**Poder Judiciário**",
+       "Aplica **suspensão temporária** e **proibição** de atividades",
+       "Lei art. 35, § 5º"
+      ],
+      [
+       "**Anatel**",
+       "Recebe e distribui às prestadoras de conexão as **ordens judiciais de bloqueio**",
+       "Decreto 12.622, art. 3º, § 1º, I"
+      ],
+      [
+       "**CGI.br**",
+       "Recebe as ordens judiciais relativas à resolução de nomes sob **‘.br’**",
+       "Decreto 12.622, art. 3º, § 1º, II"
+      ],
+      [
+       "**Polícia Federal** (Centro Nacional de Triagem de Notificações)",
+       "Recebe, valida, tria e gerencia os **relatórios de notificação** de conteúdo com indícios de crime",
+       "Lei art. 27; Decreto 12.880 arts. 36 e 37"
+      ],
+      [
+       "**Ministério da Gestão e da Inovação (MGI)**",
+       "Pode oferecer **soluções públicas gratuitas** de verificação de idade",
+       "Decreto 12.880, art. 28"
+      ],
+      [
+       "**Ministério da Justiça e Segurança Pública**",
+       "**Classificação indicativa**; atua com CNJ e CNMP na operacionalização da autorização judicial para monetização de imagem de crianças",
+       "Decreto 12.880, arts. 12 e 34, § 3º"
+      ],
+      [
+       "**Ministério Público**",
+       "Pode **denunciar** conteúdo violador, que deve ser retirado **sem ordem judicial**",
+       "Lei art. 29; Decreto art. 43"
+      ],
+      [
+       "**Pais e responsáveis**",
+       "Têm o **cuidado ativo e contínuo**; usam as ferramentas de supervisão; dão **consentimento** para download de apps",
+       "Lei arts. 3º, parágrafo único, 12 § 2º, 17, 18"
+      ]
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-6-01"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "ECA Digital × outras leis",
+   "blocos": [
+    {
+     "t": "p",
+     "texto": "O ECA Digital não substitui as demais leis. Ele **dialoga** com elas. Veja como cada uma aparece no texto:"
+    },
+    {
+     "t": "tabela",
+     "cab": [
+      "Lei",
+      "Como se liga ao ECA Digital"
+     ],
+     "linhas": [
+      [
+       "**LGPD (13.709/2018)**",
+       "Art. 3º (nível elevado de privacidade e proteção de dados *nos termos da LGPD*); art. 7º, § 2º (princípios do **art. 6º** da LGPD); art. 16 (**art. 14** da LGPD: tratamento de dados de crianças e adolescentes, e relatório de impacto); art. 31, VI (consentimento parental do **art. 14, § 1º**, da LGPD); art. 12, I (princípios do art. 6º da LGPD)"
+      ],
+      [
+       "**ECA (8.069/1990)**",
+       "Conceito de criança e adolescente (**art. 2º**); deveres de proteção integral (art. 5º); **processo sancionatório** segue o ECA (art. 35, § 3º); autorização judicial para uso da imagem (Decreto, art. 34, **art. 149 do ECA**)"
+      ],
+      [
+       "**CDC (8.078/1990)**",
+       "Deveres do art. 5º; **publicidade abusiva** que se aproveita da deficiência de julgamento da criança (Decreto, art. 31, **art. 37, § 2º, do CDC**)"
+      ],
+      [
+       "**Marco Civil (12.965/2014)**",
+       "Conceitos de internet, aplicação e terminal (art. 2º, § 1º); **prazo de guarda** de dados do **art. 15** (art. 27, § 2º)"
+      ],
+      [
+       "**Lei 13.848/2019 (agências)**",
+       "A autoridade deve observar o **Capítulo I** no processo decisório (art. 2º, X)"
+      ],
+      [
+       "**Lei 14.852/2024**",
+       "Salvaguardas do **art. 16** para jogos com interação entre usuários (art. 21)"
+      ],
+      [
+       "**Lei 13.146/2015 (Estatuto da Pessoa com Deficiência)**",
+       "Princípios observados nos fundamentos do uso (art. 4º, VII)"
+      ],
+      [
+       "**Lei 8.242/1991**",
+       "Cria o **Fundo Nacional para a Criança e o Adolescente**, que recebe as multas (art. 36-A)"
+      ]
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "prova",
+     "titulo": "Raciocínio para a prova",
+     "paragrafos": [
+      "Quando a questão mostrar uma situação envolvendo **dados de uma criança** em um aplicativo, pense em **duas camadas**: a **LGPD** (base legal, art. 14, melhor interesse) e o **ECA Digital** (privacidade por padrão, verificação de idade, supervisão parental, vedação de perfilamento publicitário). A ANPD aplica as duas."
+     ]
+    },
+    {
+     "t": "caixa",
+     "tipo": "anpd",
+     "titulo": "Na prática da ANPD: duas camadas",
+     "paragrafos": [
+      "Se o assunto é **dado pessoal de criança**, pense em duas camadas: a **LGPD** (base legal, art. 14, melhor interesse, consentimento parental para crianças) e o **ECA Digital** (privacidade por padrão, verificação de idade, supervisão parental, vedações a perfilamento publicitário). A ANPD aplica as duas."
+     ]
+    },
+    {
+     "t": "teste",
+     "ids": [
+      "q-eca-6-02",
+      "q-eca-6-03",
+      "q-eca-6-04"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Conectores que a banca troca",
+   "blocos": [
+    {
+     "t": "tabela",
+     "cab": [
+      "Verdade (lei)",
+      "Versão ‘armadilha’"
+     ],
+     "linhas": [
+      [
+       "Verificação de idade **a cada acesso**; **vedada a autodeclaração** (art. 9º, § 1º)",
+       "Basta a autodeclaração do usuário, feita uma vez no cadastro"
+      ],
+      [
+       "Contas **até 16 anos** vinculadas a um responsável (art. 24)",
+       "Contas até 12 anos (ou até 18 anos)"
+      ],
+      [
+       "Loot boxes **vedadas** para o público infantojuvenil (art. 20)",
+       "Permitidas com aviso de risco"
+      ],
+      [
+       "Retirada de conteúdo **sem ordem judicial**, se comunicada pelas fontes legitimadas (art. 29)",
+       "Retirada somente com ordem judicial"
+      ],
+      [
+       "**Denúncia anônima vedada** (art. 29, § 2º)",
+       "Denúncia anônima aceita se fundamentada"
+      ],
+      [
+       "**Suspensão e proibição** são aplicadas pelo **Judiciário** (art. 35, § 5º)",
+       "Aplicadas diretamente pela ANPD"
+      ],
+      [
+       "Relatórios de indícios de crime vão ao **Centro Nacional de Triagem (PF)**",
+       "Vão para a ANPD"
+      ],
+      [
+       "Sinal de idade **sem** data de nascimento exata (Decreto, art. 25, § 1º)",
+       "Loja envia data de nascimento completa"
+      ],
+      [
+       "Silêncio dos pais **não** autoriza download (art. 12, § 2º)",
+       "Silêncio vale como consentimento"
+      ],
+      [
+       "Configuração **mais protetiva por padrão** (art. 7º)",
+       "Menos protetiva por padrão, com opção de ativar depois"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "fechamento": {
+  "checklist": [
+   "Recitar os números-chave sem olhar (16 / 1 milhão / semestral / 30 dias / 10% / R$ 50 mi / 5 anos / 11).",
+   "Desenhar de memória quem faz o quê (ANPD, Judiciário, Anatel, CGI.br, PF, MGI, MJSP).",
+   "Dar um exemplo de situação em que LGPD e ECA Digital se aplicam juntos."
+  ],
+  "cartoes": true,
+  "caso": {
+   "titulo": "estudo de caso para treinar a discursiva",
+   "cenario": "Um aplicativo de bem-estar para adolescentes de 13 a 17 anos tem 2 milhões de usuários no Brasil. Ele coleta localização e tempo de uso, usa recomendação personalizada e um assistente de IA conversacional, e analisa as emoções do usuário para oferecer anúncios.",
+   "pergunta": "Em uma resposta curta (como num estudo de caso), liste as obrigações e vedações aplicáveis e como a ANPD poderia atuar.",
+   "resposta": [
+    "**Alcance:** produto direcionado ao público infantojuvenil, logo dentro da lei (art. 1º).",
+    "**Privacidade por padrão e supervisão:** configuração mais protetiva (art. 7º); controle sobre recomendação personalizada e restrição à geolocalização, com aviso (art. 17, § 4º, V e VI).",
+    "**IA conversacional:** transparência sobre ser sintético, prevenção de manipulação e avaliação de risco algorítmico (Decreto 12.880, art. 11).",
+    "**Publicidade:** **vedados** o perfilamento e a análise emocional para direcionar anúncios (art. 22) e a criação de perfis comportamentais para esse fim (art. 26).",
+    "**Transparência:** com mais de 1 milhão de usuários na faixa etária, relatórios **semestrais** em português (art. 31) e avaliação de impacto (Decreto, art. 47).",
+    "**LGPD:** tratamento no **melhor interesse** do adolescente e demais regras do art. 14, além do relatório de impacto sob requisição da ANPD (art. 16, parágrafo único).",
+    "**Atuação da ANPD:** orientação e regulamentação, fiscalização e, havendo infração, **advertência ou multa** (art. 35, I e II); suspensão e proibição dependem do **Judiciário** (art. 35, § 5º)."
+   ]
+  }
+ },
+ "fontes": [
+  {
+   "rotulo": "Lei nº 15.211/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.622/2025 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12622.htm"
+  },
+  {
+   "rotulo": "Decreto nº 12.880/2026 (Planalto)",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm"
+  }
+ ]
+}
