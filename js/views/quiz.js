@@ -1,4 +1,4 @@
-// Caderno de questões no estilo do TEC Concursos: marcar → "Resolver questão" → gabarito + resolução com a lei citada,
+// Caderno de questões: marcar → "Resolver questão" → gabarito + resolução com a lei citada,
 // desempenho na questão, abas (Questões, Índice, Estatísticas, Gabarito, Configurações), pontuação normal/líquida, simulado.
 import * as D from '../dados.js';
 import { get, mudar, resumoQuestoes } from '../store.js';
@@ -189,7 +189,7 @@ export async function telaQuestoes(app, _p, q) {
     const ver = el.querySelector('#verRes'); const icRes = el.querySelector('#icRes');
     const abrirRes = async () => { if (extra.dataset.k === 'res') { extra.innerHTML = ''; extra.dataset.k = ''; return; } extra.dataset.k = 'res'; extra.innerHTML = await resolucao(it); };
     if (ver) ver.onclick = abrirRes; if (icRes) icRes.onclick = abrirRes;
-    if (resolvidaAgora === it.id && extra.dataset.k !== 'res') { /* resolução abre sob demanda, como no TEC */ }
+    if (resolvidaAgora === it.id && extra.dataset.k !== 'res') { /* resolução abre sob demanda */ }
   }
 
   function resolverAgora(it) {

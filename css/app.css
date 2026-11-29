@@ -210,3 +210,7 @@ blockquote.lei{font-family:Georgia,serif;border-left:3px solid var(--linha);marg
 }
 .bl.marcado+.bl.marcado{margin-top:.15em}
 @media print{.faixa-dev,.topo,.nav-aula,.acoes,.q-nav,.ferr-passo,.gaveta,.toasts{display:none!important}body{background:#fff;color:#000}.card{box-shadow:none}}
+
+.rodape{max-width:860px;margin:0 auto;padding:6px 16px 28px;color:var(--suave);font-size:.8rem;text-align:center}
+@media (max-width:620px){.rodape{padding-bottom:110px}}
+@media print{.rodape{display:none}}
