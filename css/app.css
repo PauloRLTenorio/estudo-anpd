@@ -201,5 +201,12 @@ blockquote.lei{font-family:Georgia,serif;border-left:3px solid var(--linha);marg
 .nota-no{display:block;font-size:.84rem;color:var(--suave);margin:2px 0 0 6px}
 .mapa.recordacao .mm li.fechado>.no.tem{background:repeating-linear-gradient(45deg,var(--card),var(--card) 8px,var(--info-bg) 8px,var(--info-bg) 16px)}
 
-@media (max-width:620px){.menu a{padding:7px 9px;font-size:.88rem}.marca-txt{display:none}.btn-conta{max-width:90px;overflow:hidden;text-overflow:ellipsis}.hero h1{font-size:1.4rem}}
+@media (max-width:620px){
+  .topo{justify-content:space-between}.marca-txt{display:none}.btn-conta{max-width:96px;overflow:hidden;text-overflow:ellipsis}.hero h1{font-size:1.4rem}
+  .menu{position:fixed;left:0;right:0;bottom:0;z-index:40;flex:none;background:var(--prim-esc);padding:4px 2px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;overflow:visible;border-top:1px solid rgba(255,255,255,.18)}
+  .menu a{flex:1;text-align:center;padding:10px 2px;font-size:.76rem}
+  .conteudo{padding-bottom:120px}.toasts{bottom:84px}
+  .faixa-dev{font-size:.7rem}
+}
+.bl.marcado+.bl.marcado{margin-top:.15em}
 @media print{.faixa-dev,.topo,.nav-aula,.acoes,.q-nav,.ferr-passo,.gaveta,.toasts{display:none!important}body{background:#fff;color:#000}.card{box-shadow:none}}
