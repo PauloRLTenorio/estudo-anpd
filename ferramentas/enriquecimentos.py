@@ -15,7 +15,7 @@ ENRIQ = {
   ],
   "porqueANPD": "A ANPD passou a ser, além da autoridade da LGPD, a autoridade do ECA Digital. Na prática, o especialista vai olhar para produtos reais (aplicativos, jogos, redes sociais, lojas de aplicativos) e responder: isso é ‘de acesso provável’ por menores? Quais dados estão sendo tratados? A configuração padrão protege? Entender o **alcance** da lei é o primeiro passo de qualquer fiscalização.",
   "passos": {
-    0: {"fim": [figura("linha-do-tempo.svg", "Linha do tempo: 17/09/2025 lei e Decreto 12.622; 17/03/2026 vigência; 18/03/2026 Decreto 12.880", "As três datas que mais caem. Note que o decreto regulamentador veio um dia depois de a lei entrar em vigor.")]},
+    0: {"fim": [figura("linha-do-tempo.svg", "Linha do tempo: 17/09/2025 lei e Decreto 12.622; 17/03/2026 vigência; 18/03/2026 Decreto 12.880", "Linha do tempo do ECA Digital: o decreto regulamentador veio um dia depois de a lei entrar em vigor. O ‘Centro de Triagem (PF)’ é o Centro Nacional de Triagem de Notificações, que o Decreto 12.880 (art. 37) autoriza criar dentro da Polícia Federal para receber os relatórios de conteúdo com indício de crime (você vê isso na aula 5).")]},
     1: {"fim": [caso("o aplicativo ‘Ritmo’", "O ‘Ritmo’ é um aplicativo de vídeos curtos de uma empresa sediada em outro país. Os termos de uso dizem ‘18+’, mas os vídeos mais virais são de dança e desafios populares entre 12 e 16 anos, o cadastro leva 30 segundos e há mensagens privadas entre desconhecidos.",
                        "A Lei 15.211 se aplica ao ‘Ritmo’? Quais critérios do art. 1º, parágrafo único, você usaria?",
                        ["**Sim, em tese.** O aplicativo é de **acesso provável** por adolescentes, mesmo sem ser ‘direcionado’ a eles, e a empresa estar no exterior **não afasta** a lei (art. 1º, caput).",
@@ -24,7 +24,7 @@ ENRIQ = {
     2: {"fim": [anpd("Quando você ler uma política de privacidade ou um relatório de impacto, o **dicionário do art. 2º** diz o que é ‘perfilamento’, ‘monetização’ ou ‘rede social’. Se o fornecedor usa outro conceito, é você quem confere se o produto se enquadra no conceito **da lei**.", "Na prática da ANPD: o dicionário vira régua")]},
     3: {"inicio": [analogia("É como a regra de segurança de brinquedos: o **fabricante** é quem precisa testar e garantir que o produto é seguro. Os pais continuam brincando junto, supervisionando (art. 3º, parágrafo único), mas a lei **não transfere** toda a responsabilidade para eles.")]},
   },
-  "testes": {0: ["q-eca-1-09"], 1: ["q-eca-1-01", "q-eca-1-13", "q-eca-1-02", "q-eca-1-03"], 2: ["q-eca-1-05", "q-eca-1-06", "q-eca-1-07"], 3: ["q-eca-1-11"], 4: ["q-eca-1-08"]},
+  "testes": {0: ["q-eca-1-09", "q-eca-1-14"], 1: ["q-eca-1-01", "q-eca-1-13", "q-eca-1-02", "q-eca-1-03"], 2: ["q-eca-1-05", "q-eca-1-06", "q-eca-1-07"], 3: ["q-eca-1-11"], 4: ["q-eca-1-08"]},
   "checklist": ["Explicar o que é o ECA Digital e quando entrou em vigor (17/03/2026).", "Dizer os dois critérios do art. 1º (direcionado **ou** acesso provável) e as 3 situações de acesso provável (A-F-R).", "Diferenciar **perfilamento**, **monetização** e **impulsionamento**.", "Dizer quem é a autoridade (ANPD) e o que ela aplica (advertência e multa)."],
 },
 "eca-2-deveres-gerais": {
@@ -110,8 +110,14 @@ ENRIQ = {
     "Saiba **quem faz o quê**: ANPD, Judiciário, Anatel, CGI.br, Polícia Federal, MGI e Ministério da Justiça.",
     "O ECA Digital conversa com **LGPD, ECA, CDC e Marco Civil**: a ANPD aplica as duas primeiras camadas juntas.",
   ],
-  "porqueANPD": "O trabalho (e a prova) cobram a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
+  "porqueANPD": "O trabalho da ANPD exige a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
   "passos": {
+    0: {"inicio": [{"t": "caixa", "tipo": "info", "titulo": "Como a Cebraspe escreve os itens (o que vimos em provas oficiais)", "itens": [
+        "**Formato:** na prova do curso de formação da ANATEL (2024), todos os 80 itens eram **Certo/Errado**; na do STJ (2024), também. A ApexBrasil (2022) usou múltipla escolha. O edital da ANPD **ainda não foi publicado**, então o formato não está confirmado.",
+        "**Tamanho:** itens curtos (média de cerca de 35 palavras na ANATEL). Só cerca de 1 em cada 8 traz palavras como ‘somente’, ‘apenas’, ‘sempre’ ou ‘qualquer’.",
+        "**Em proteção de dados** (ANATEL 2024 e ApexBrasil 2022), os itens trocaram a definição de um princípio pela de outro, misturaram hipóteses em que a lei não se aplica com o alcance geral, exigiram condições cumulativas (comunicação de incidente) e perguntaram natureza jurídica, mandato e composição da ANPD.",
+        "**Datas:** nesses cerca de 130 itens (ANATEL e STJ), nenhum perguntou a data de publicação ou de vigência de uma lei. Datas apareceram como **prazo-limite** (por exemplo, 30 de novembro) ou como dado de um caso. É uma amostra pequena, não uma estatística: serve para não exagerar na memorização de datas e para dar peso a **prazos, números, competências e quem faz o quê**.",
+        "O Termo de Referência da ANPD pede itens que exijam **análise, interpretação e aplicação**, e uma discursiva com estudo de caso."]}]},
     1: {"inicio": [figura("quem-faz-o-que.svg", "Quem faz o quê no ECA Digital", "A ANPD está no centro, mas depende de outros atores para bloquear, investigar e oferecer soluções públicas.")]},
     2: {"fim": [anpd("Se o assunto é **dado pessoal de criança**, pense em duas camadas: a **LGPD** (base legal, art. 14, melhor interesse, consentimento parental para crianças) e o **ECA Digital** (privacidade por padrão, verificação de idade, supervisão parental, vedações a perfilamento publicitário). A ANPD aplica as duas.", "Na prática da ANPD: duas camadas")]},
   },

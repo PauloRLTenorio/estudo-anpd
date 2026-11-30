@@ -6,7 +6,7 @@ import { toast } from './ferramentas.js';
 import { linkWhatsApp } from '../conta.js';
 
 const ROTULO_CAIXA = {
-  prova: ['🎯', 'Cai na prova'], atencao: ['⚠️', 'Atenção'], dica: ['💡', 'Para memorizar'], exemplo: ['🧩', 'Exemplo'],
+  prova: ['🎯', 'Ponto-chave'], atencao: ['⚠️', 'Atenção'], dica: ['💡', 'Para memorizar'], exemplo: ['🧩', 'Exemplo'],
   info: ['ℹ️', 'Entenda'], analogia: ['🪄', 'Pense assim'], anpd: ['🛡️', 'Na prática da ANPD'],
 };
 

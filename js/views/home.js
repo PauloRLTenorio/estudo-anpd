@@ -59,7 +59,7 @@ export async function telaHoje(app) {
         <li><strong>Leia um bloco</strong> da aula (3–5 min) e responda o <em>teste rápido</em>. Errar faz parte: é assim que a memória se firma.</li>
         <li><strong>Abra a lei</strong> no chip azul (ex.: <span class="ref falso">art. 9º, § 1º</span>) sempre que quiser ver o texto oficial com o trecho marcado.</li>
         <li><strong>Revise os cartões</strong> todo dia: poucos minutos, mas é o que faz lembrar na prova.</li>
-        <li><strong>Treine questões</strong> no estilo da banca, de preferência depois de revisar a aula.</li>
+        <li><strong>Treine questões</strong> no formato Certo/Errado usado pela Cebraspe, de preferência depois de revisar a aula.</li>
         <li>Use o cronômetro <strong>⏱</strong> (25 min de foco, 5 de pausa) e o botão <strong>Aa</strong> para ajustar a leitura.</li>
       </ol></section>`;
 }

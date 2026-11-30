@@ -225,7 +225,7 @@ export async function telaQuestoes(app, _p, q) {
           <div class="seg"><label><input type="radio" name="pont" value="normal" ${!liq ? 'checked' : ''}> Normal</label><label><input type="radio" name="pont" value="liquida" ${liq ? 'checked' : ''}> Líquida (certas − erradas)</label></div>
           <div class="dois">${donut([{ nome: 'Acertos', v: r.acertos, cor: 'var(--ok)' }, { nome: 'Erros', v: r.erros, cor: 'var(--erro)' }, { nome: 'Em branco', v: r.branco, cor: 'var(--linha)' }], `${r.resolvidas ? pct(r.acertos, r.resolvidas) : 0}%`)}
           <ul class="mini-lista"><li>Pontuação ${liq ? 'líquida' : 'normal'}: <strong>${nota}</strong> de ${r.total}</li><li>Aproveitamento nas resolvidas: <strong>${pct(r.acertos, r.resolvidas)}%</strong></li></ul></div>
-          <p class="mini">No Cebraspe, em itens Certo/Errado, o edital costuma prever que <em>um erro anula um acerto</em>; item em branco não pontua nem desconta. Confira sempre o edital.</p></div>
+          <p class="mini">Nos itens Certo/Errado da Cebraspe, o edital costuma prever que <em>um erro anula um acerto</em>, e o item em branco não pontua nem desconta (assim constava no caderno do STJ 2024). O edital da ANPD ainda não saiu: confira a regra dele.</p></div>
       </div>
       <div class="card"><h3>Desempenho por assunto</h3>
         <div class="seg"><span class="mini">Pontos fortes e fracos entre os assuntos que você já resolveu</span></div>

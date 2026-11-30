@@ -22,15 +22,15 @@
     },
     {
      "t": "p",
-     "texto": "Pense nela como o ‘cinto de segurança’ da internet para menores de 18 anos: em vez de deixar toda a responsabilidade com os pais, a lei **obriga as empresas** (os *fornecedores* de produtos e serviços digitais) a projetarem seus produtos já pensando na proteção de crianças e adolescentes, e **cria uma autoridade** para fiscalizar."
+     "texto": "Pense nela como o ‘cinto de segurança’ da internet para menores de 18 anos: em vez de deixar toda a responsabilidade com os pais, a lei **obriga as empresas** (os *fornecedores* de produtos e serviços digitais) a projetarem seus produtos já pensando na proteção de crianças e adolescentes, e **prevê uma autoridade administrativa autônoma** para fiscalizar (o Decreto 12.622 designou a ANPD para esse papel)."
     },
     {
      "t": "caixa",
      "tipo": "prova",
-     "titulo": "Datas que a banca gosta de cobrar",
+     "titulo": "Datas para se situar",
      "itens": [
-      "**17/09/2025**: data da lei (publicada em edição extra do DOU nesse dia).",
-      "**17/03/2026**: data em que a lei **entrou em vigor** (art. 41-A, incluído pela Lei nº 15.352/2026). A redação original da Medida Provisória nº 1.319/2025 falava em ‘seis meses após a publicação’, e a Lei 15.352/2026 fixou a data certa.",
+      "**17/09/2025**: data da lei (publicada em edição extra do DOU nesse dia). No mesmo dia, o Decreto nº 12.622 designou a ANPD como a autoridade administrativa autônoma do ECA Digital.",
+      "**17/03/2026**: data em que a lei **entrou em vigor** (art. 41-A, incluído pela Lei nº 15.352/2026). A redação original da Medida Provisória nº 1.319/2025 falava em ‘seis meses após a publicação’, e a Lei 15.352/2026 fixou a data certa. Entre a publicação e a vigência há um intervalo (*vacatio legis*) para os fornecedores se adaptarem: a lei já existe, mas ainda não obriga.",
       "**18/03/2026**: Decreto nº 12.880, que regulamenta a lei (um dia depois de ela entrar em vigor)."
      ]
     },
@@ -43,12 +43,13 @@
      "t": "svg",
      "arquivo": "linha-do-tempo.svg",
      "alt": "Linha do tempo: 17/09/2025 lei e Decreto 12.622; 17/03/2026 vigência; 18/03/2026 Decreto 12.880",
-     "legenda": "As três datas que mais caem. Note que o decreto regulamentador veio um dia depois de a lei entrar em vigor."
+     "legenda": "Linha do tempo do ECA Digital: o decreto regulamentador veio um dia depois de a lei entrar em vigor. O ‘Centro de Triagem (PF)’ é o Centro Nacional de Triagem de Notificações, que o Decreto 12.880 (art. 37) autoriza criar dentro da Polícia Federal para receber os relatórios de conteúdo com indício de crime (você vê isso na aula 5)."
     },
     {
      "t": "teste",
      "ids": [
-      "q-eca-1-09"
+      "q-eca-1-09",
+      "q-eca-1-14"
      ]
     }
    ]
@@ -109,7 +110,7 @@
      "tipo": "dica",
      "titulo": "Memorize: A-F-R",
      "paragrafos": [
-      "**A**tratividade, **F**acilidade, **R**isco. Os três pontos do ‘acesso provável’. Na prova, atenção a questões que troquem um desses termos (por exemplo, trocar ‘risco’ por ‘gratuidade’ ou ‘faixa etária do cadastro’)."
+      "**A**tratividade, **F**acilidade, **R**isco. Os três pontos do ‘acesso provável’. Se uma afirmação trocar um desses termos (por exemplo, disser que o acesso provável depende de ‘gratuidade’ ou da ‘faixa etária do cadastro’), ela não corresponde à lei."
      ]
     },
     {
@@ -147,7 +148,7 @@
    "blocos": [
     {
      "t": "p",
-     "texto": "O art. 2º traz 12 definições. Várias reaparecem em questões porque a banca troca o conceito de um pelo de outro. Veja os principais:"
+     "texto": "O art. 2º traz 12 definições. Vale distinguir bem os conceitos, porque vários são parecidos e uma afirmação pode atribuir a definição de um a outro. Veja os principais:"
     },
     {
      "t": "tabela",
@@ -209,7 +210,7 @@
     {
      "t": "caixa",
      "tipo": "atencao",
-     "titulo": "Pegadinhas do dicionário",
+     "titulo": "Distinções importantes do dicionário",
      "itens": [
       "**Perfilamento** vale para tratamento **automatizado ou não**. Não é só algoritmo.",
       "**Monetização** inclui remuneração **indireta**, como publicidade e patrocínios.",
@@ -297,7 +298,7 @@
      "tipo": "dica",
      "titulo": "Como decorar o art. 4º",
      "paragrafos": [
-      "Agrupe em quatro ideias: **proteção** (I, II, III, IV), **autonomia progressiva** (V), **anti-exploração comercial** (VI) e **educação, inclusão e transparência** (VII, VIII, IX). Em prova, o erro típico é trocar ‘proteção integral’ por ‘proteção parcial’ ou inserir um fundamento que não existe (por exemplo, ‘livre iniciativa irrestrita’)."
+      "Agrupe em quatro ideias: **proteção** (I, II, III, IV), **autonomia progressiva** (V), **anti-exploração comercial** (VI) e **educação, inclusão e transparência** (VII, VIII, IX). Uma afirmação falsa poderia, por exemplo, trocar ‘proteção integral’ por ‘proteção parcial’ ou inserir um fundamento que não existe (como ‘livre iniciativa irrestrita’)."
      ]
     },
     {
@@ -327,7 +328,7 @@
     {
      "t": "caixa",
      "tipo": "prova",
-     "titulo": "Uma frase para a prova",
+     "titulo": "Uma frase para guardar",
      "paragrafos": [
       "A **ANPD** é a autoridade do ECA Digital: **edita normas complementares** e **fiscaliza em todo o território nacional** (art. 34 da lei) e aplica **advertência e multa** (art. 35, § 5º). Já **suspensão temporária** e **proibição de atividades** são aplicadas pelo **Poder Judiciário**."
      ]

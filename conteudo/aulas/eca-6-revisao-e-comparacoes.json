@@ -5,17 +5,29 @@
  "titulo": "6. Revisão: números, quem faz o quê e comparação com LGPD, ECA, CDC e Marco Civil",
  "tempo": 16,
  "lei": "l15211",
- "resumo": "Aula de fechamento para revisar antes das questões: os números que mais caem, o quadro de competências de cada órgão e o mapa de ligações do ECA Digital com as outras leis.",
+ "resumo": "Aula de fechamento para revisar antes das questões: os números-chave, o quadro de competências de cada órgão e o mapa de ligações do ECA Digital com as outras leis.",
  "em30": [
   "Revise os **números**: 16 anos, 1 milhão, 30 dias, 10%, R$ 50 milhões, 5 anos, 11 proibidos.",
   "Saiba **quem faz o quê**: ANPD, Judiciário, Anatel, CGI.br, Polícia Federal, MGI e Ministério da Justiça.",
   "O ECA Digital conversa com **LGPD, ECA, CDC e Marco Civil**: a ANPD aplica as duas primeiras camadas juntas."
  ],
- "porqueANPD": "O trabalho (e a prova) cobram a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
+ "porqueANPD": "O trabalho da ANPD exige a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
  "passos": [
   {
-   "titulo": "Os números e as datas que mais caem",
+   "titulo": "Os números e as datas para guardar",
    "blocos": [
+    {
+     "t": "caixa",
+     "tipo": "info",
+     "titulo": "Como a Cebraspe escreve os itens (o que vimos em provas oficiais)",
+     "itens": [
+      "**Formato:** na prova do curso de formação da ANATEL (2024), todos os 80 itens eram **Certo/Errado**; na do STJ (2024), também. A ApexBrasil (2022) usou múltipla escolha. O edital da ANPD **ainda não foi publicado**, então o formato não está confirmado.",
+      "**Tamanho:** itens curtos (média de cerca de 35 palavras na ANATEL). Só cerca de 1 em cada 8 traz palavras como ‘somente’, ‘apenas’, ‘sempre’ ou ‘qualquer’.",
+      "**Em proteção de dados** (ANATEL 2024 e ApexBrasil 2022), os itens trocaram a definição de um princípio pela de outro, misturaram hipóteses em que a lei não se aplica com o alcance geral, exigiram condições cumulativas (comunicação de incidente) e perguntaram natureza jurídica, mandato e composição da ANPD.",
+      "**Datas:** nesses cerca de 130 itens (ANATEL e STJ), nenhum perguntou a data de publicação ou de vigência de uma lei. Datas apareceram como **prazo-limite** (por exemplo, 30 de novembro) ou como dado de um caso. É uma amostra pequena, não uma estatística: serve para não exagerar na memorização de datas e para dar peso a **prazos, números, competências e quem faz o quê**.",
+      "O Termo de Referência da ANPD pede itens que exijam **análise, interpretação e aplicação**, e uma discursiva com estudo de caso."
+     ]
+    },
     {
      "t": "tabela",
      "cab": [
@@ -226,7 +238,7 @@
     {
      "t": "caixa",
      "tipo": "prova",
-     "titulo": "Raciocínio para a prova",
+     "titulo": "Como raciocinar",
      "paragrafos": [
       "Quando a questão mostrar uma situação envolvendo **dados de uma criança** em um aplicativo, pense em **duas camadas**: a **LGPD** (base legal, art. 14, melhor interesse) e o **ECA Digital** (privacidade por padrão, verificação de idade, supervisão parental, vedação de perfilamento publicitário). A ANPD aplica as duas."
      ]
@@ -250,7 +262,7 @@
    ]
   },
   {
-   "titulo": "Conectores que a banca troca",
+   "titulo": "Conectores que mudam o sentido",
    "blocos": [
     {
      "t": "tabela",

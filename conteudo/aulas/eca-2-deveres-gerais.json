@@ -104,7 +104,7 @@
      "tipo": "prova",
      "titulo": "Quatro verbos do caput",
      "paragrafos": [
-      "A banca pode trocar os verbos. O texto fala em risco de **acesso, exposição, recomendação ou facilitação de contato**. Perceba que **‘recomendação’** mostra que o algoritmo que sugere conteúdo também responde, não só o conteúdo em si."
+      "Fique atento aos verbos exatos. O texto fala em risco de **acesso, exposição, recomendação ou facilitação de contato**. Perceba que **‘recomendação’** mostra que o algoritmo que sugere conteúdo também responde, não só o conteúdo em si."
      ]
     },
     {
@@ -146,7 +146,7 @@
     {
      "t": "caixa",
      "tipo": "atencao",
-     "titulo": "Pegadinha clássica",
+     "titulo": "Cuidado com a inversão",
      "paragrafos": [
       "Se a questão disser que a lei permite que o produto venha, **por padrão**, com a configuração **menos** protetiva, desde que o usuário possa ativar a mais protetiva depois, está **errada**. A regra é o contrário: o **padrão** já é o **mais protetivo**."
      ]
@@ -260,7 +260,7 @@
     },
     {
      "t": "p",
-     "texto": "O parágrafo único completa: **a ANPD regulamentará e fiscalizará** esse artigo. Isso liga o ECA Digital ao tema de **IA e dados pessoais**, que a ANPD tende a cobrar com força."
+     "texto": "O parágrafo único completa: **a ANPD regulamentará e fiscalizará** esse artigo. Isso liga o ECA Digital ao tema de **IA e dados pessoais**, que é o campo de atuação da ANPD."
     },
     {
      "t": "caixa",
