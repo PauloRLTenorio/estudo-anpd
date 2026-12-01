@@ -9,7 +9,7 @@
  "em30": [
   "Revise os **números**: 16 anos, 1 milhão, 30 dias, 10%, R$ 50 milhões, 5 anos, 11 proibidos.",
   "Saiba **quem faz o quê**: ANPD, Judiciário, Anatel, CGI.br, Polícia Federal, MGI e Ministério da Justiça.",
-  "O ECA Digital conversa com **LGPD, ECA, CDC e Marco Civil**: a ANPD aplica as duas primeiras camadas juntas."
+  "O ECA Digital conversa com **LGPD, ECA, CDC e Marco Civil**: a ANPD aplica juntas duas camadas: a LGPD e o ECA Digital."
  ],
  "porqueANPD": "O trabalho da ANPD exige a **conexão entre normas**. Esta aula é um mapa para não confundir quem aplica o quê e para enxergar as **duas camadas** (LGPD e ECA Digital) que a ANPD aplica juntas quando o assunto é dado pessoal de criança ou adolescente.",
  "passos": [
@@ -108,7 +108,7 @@
       ],
       [
        "**90 dias**",
-       "Prazo para aplicar a autorização judicial a conteúdo monetizado que explore imagem ou rotina de criança",
+       "Janela de 90 dias após a publicação do decreto: a exigência de autorização judicial vale para conteúdo cuja monetização ou impulsionamento se inicie nesse prazo (texto do § 2º)",
        "Decreto, art. 34, § 2º"
       ]
      ]
@@ -333,7 +333,7 @@
     "**IA conversacional:** transparência sobre ser sintético, prevenção de manipulação e avaliação de risco algorítmico (Decreto 12.880, art. 11).",
     "**Publicidade:** **vedados** o perfilamento e a análise emocional para direcionar anúncios (art. 22) e a criação de perfis comportamentais para esse fim (art. 26).",
     "**Transparência:** com mais de 1 milhão de usuários na faixa etária, relatórios **semestrais** em português (art. 31) e avaliação de impacto (Decreto, art. 47).",
-    "**LGPD:** tratamento no **melhor interesse** do adolescente e demais regras do art. 14, além do relatório de impacto sob requisição da ANPD (art. 16, parágrafo único).",
+    "**LGPD:** tratamento no **melhor interesse** do adolescente e demais regras do art. 14 da LGPD. **ECA Digital:** além disso, relatório de impacto sob requisição da ANPD (art. 16, parágrafo único, da Lei 15.211).",
     "**Atuação da ANPD:** orientação e regulamentação, fiscalização e, havendo infração, **advertência ou multa** (art. 35, I e II); suspensão e proibição dependem do **Judiciário** (art. 35, § 5º)."
    ]
   }

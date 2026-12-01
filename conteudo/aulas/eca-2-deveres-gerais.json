@@ -278,9 +278,9 @@
      "cenario": "Um aplicativo de reforço escolar inclui um assistente de IA que conversa por texto com alunos de 11 a 16 anos. O assistente tem nome humano, elogia o aluno ao fim de cada resposta e pergunta repetidamente ‘mais uma pergunta?’. O aplicativo envia notificações diárias: ‘sua sequência está em risco!’.",
      "pergunta": "Quais dispositivos do Decreto 12.880/2026 estão em jogo?",
      "resposta": [
-      "**Art. 11 (IA conversacional):** o assistente deve ser **transparente** sobre ser sintético e automatizado. Nome e comportamento de pessoa vão contra isso. Há ainda o dever de prevenir **manipulação comportamental** e avaliar o **risco algorítmico**.",
-      "**Art. 9º (uso excessivo):** ‘mais uma pergunta?’ repetido (novo conteúdo sem solicitação), recompensa pela sequência (recompensa pelo tempo de uso) e notificações em excesso estão no rol.",
-      "**Art. 10 (práticas manipulativas):** ‘sua sequência está em risco!’ pode explorar vulnerabilidades cognitivas e etárias, e o enquadramento depende do **efeito** da interface.",
+      "**Art. 11 (IA conversacional):** o assistente deve ser **transparente** sobre ser sintético e automatizado. Um nome humano, sem aviso claro de que se trata de uma máquina, vai contra isso. Há ainda o dever de prevenir **manipulação comportamental** e avaliar o **risco algorítmico**.",
+      "**Art. 9º (uso excessivo):** o parágrafo único traz quatro mecanismos e, ao contrário do art. 10, não usa ‘entre outras’. Por isso cada comportamento precisa ser conferido contra o rol. Notificações diárias só entram em ‘notificações excessivas’ conforme a frequência e o volume. O ‘mais uma pergunta?’ e a sequência diária só se encaixam em ‘novos conteúdos sem solicitação’ e ‘recompensas pelo tempo de uso’ se o produto de fato entregar conteúdo ou prêmio por isso. O enquadramento é uma análise, não é automático.",
+      "**Art. 10 (práticas manipulativas):** ‘sua sequência está em risco!’ lembra a **urgência fabricada** e a **pressão emocional** do inciso II do parágrafo único. O enquadramento depende do **objetivo ou efeito** da interface sobre as vulnerabilidades cognitivas e etárias do aluno.",
       "Quem regulamenta e fiscaliza: **ANPD** (art. 11, parágrafo único)."
      ]
     },

@@ -48,7 +48,7 @@
      "tipo": "dica",
      "titulo": "Ponte com a LGPD",
      "paragrafos": [
-      "O ‘relatório de impacto’ do art. 16 lembra o **RIPD** (relatório de impacto à proteção de dados pessoais) da LGPD. O ECA Digital **reforça** o RIPD para o público infantojuvenil. Veja a comparação na aula 6."
+      "O ‘relatório de impacto’ do art. 16 lembra o **RIPD** (relatório de impacto à proteção de dados pessoais) da LGPD, mas não é o mesmo documento: o art. 16 fala em relatório de impacto, de monitoramento e de avaliação, compartilhado sob requisição da autoridade, na forma de regulamento. Veja os pontos de contato com a LGPD na aula 6."
      ]
     },
     {
@@ -289,7 +289,7 @@
      "tipo": "prova",
      "titulo": "O número 16",
      "paragrafos": [
-      "**Até 16 anos**: a conta deve estar **vinculada à conta de um responsável legal**. Não é ‘até 12’, nem ‘até 14’, nem ‘até 18’. É um dos números centrais da lei. Nas redes sociais, o dever do caput vale para os provedores direcionados a esse público **ou de acesso provável**."
+      "**Até 16 anos**: a conta deve estar **vinculada à conta de um responsável legal**. Não é ‘até 12’, nem ‘até 14’, nem ‘até 18’. É um dos números centrais da lei. O caput fala em ‘provedores de produtos ou serviços’ direcionados a esse público **ou de acesso provável** (o texto não cita ‘rede social’, embora esteja no capítulo das redes sociais)."
      ]
     },
     {
@@ -337,7 +337,7 @@
      "cenario": "Uma rede social identifica, por mecanismos de verificação, fundados indícios de que uma conta é de um adolescente de 15 anos que não tem conta de responsável vinculada. A rede suspende o acesso e abre um procedimento para o responsável legal comprovar a idade.",
      "pergunta": "A conduta está de acordo com o art. 24? E o que pode ser feito com os dados da comprovação?",
      "resposta": [
-      "Em linhas gerais, sim. O § 4º manda **suspender** diante de fundados indícios e assegurar **procedimento célere e acessível**, em que o responsável possa **apresentar apelação e comprovar a idade**, nos termos de regulamento.",
+      "Depende do gatilho. O caput do art. 24 exige o vínculo com um responsável até os 16 anos. Já o § 4º manda **suspender** quando há fundados indícios de operação **em desconformidade com os requisitos de idade mínima previstos na legislação**, e o texto do § 4º não diz qual é essa idade mínima: é preciso identificar a regra aplicável ao serviço. Confirmado o gatilho, o procedimento deve ser **célere e acessível**, em que o responsável possa **apresentar apelação e comprovar a idade**, nos termos de regulamento.",
       "Os dados coletados para confirmar a identificação só podem ser usados para **verificação de idade** (§ 3º; art. 13) e **não** podem alimentar **perfis comportamentais** para publicidade (art. 26).",
       "A efetividade dos mecanismos de identificação de contas é **avaliada pela ANPD** (§ 2º)."
      ]

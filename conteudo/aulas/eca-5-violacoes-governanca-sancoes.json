@@ -46,7 +46,7 @@
       "**Art. 38**: os relatórios têm **classificação de sigilo** compatível com a natureza sensível das informações.",
       "**Art. 39**: os fornecedores devem comunicar ao Centro as violações que decorram de: (I) conteúdos que evidenciem **infrações penais ou atos infracionais ligados à exploração, ao abuso ou ao aliciamento sexual**; (II) **sequestro e cárcere privado**; (III) **aliciamento, recrutamento ou cooptação** para práticas que representem risco crível, iminente ou em andamento de **lesão física grave ou morte**, incluídos **tráfico** de crianças e adolescentes ou atos preparatórios de **violência extrema contra comunidade escolar** ou grupos vulnerabilizados.",
       "**Art. 40**: o descumprimento do art. 27 **sujeita às penalidades do art. 35** quando houver **falha reincidente** nos mecanismos de moderação. **Falha isolada ou residual**, inerente ao estado da técnica e à natureza da operação, **não** gera penalidade, observados proporcionalidade e razoabilidade (§ 2º).",
-      "**Art. 42**: o cumprimento será feito por **sistemas automatizados**, com mecanismos que impeçam a disseminação do conteúdo violador e evitem a dispersão de investigações."
+      "**Art. 42**: as informações sobre as violações do art. 39 chegam ao Centro por **relatório de notificação**. Já o dever do art. 28, parágrafo único, da lei (**oficiar às autoridades** quando notificados) será cumprido por **sistemas automatizados**, com mecanismos que impeçam a disseminação do conteúdo violador e evitem a dispersão de investigações."
      ]
     },
     {
@@ -99,7 +99,7 @@
     },
     {
      "t": "p",
-     "texto": "O **art. 43 do decreto** detalha os legitimados a denunciar: (I) a **vítima ou seus representantes**; (II) o **Ministério Público**; (III) as **autoridades policiais**; (IV) as **entidades representativas da sociedade civil** de defesa dos direitos de crianças e adolescentes de reconhecida atuação nacional. O **art. 44** diz que **compete à ANPD habilitar** essas entidades (IV), que devem, **cumulativamente**: ter experiência na proteção de direitos no ambiente digital, ser **independentes** dos fornecedores, adotar procedimentos que assegurem qualidade e imparcialidade e **não ter fins lucrativos**."
+     "texto": "O **art. 43 do decreto** detalha os legitimados a denunciar e acrescenta as autoridades policiais: (I) a **vítima ou seus representantes**; (II) o **Ministério Público**; (III) as **autoridades policiais**; (IV) as **entidades representativas da sociedade civil** de defesa dos direitos de crianças e adolescentes de reconhecida atuação nacional. O **art. 44** diz que **compete à ANPD habilitar** essas entidades (IV), que devem, **cumulativamente**: ter experiência na proteção de direitos no ambiente digital, ser **independentes** dos fornecedores, adotar procedimentos que assegurem qualidade e imparcialidade e **não ter fins lucrativos**."
     },
     {
      "t": "lista",
@@ -284,7 +284,7 @@
       "Advertência: **até 30 dias** para corrigir.",
       "Multa: **até 10%** do faturamento do grupo econômico **no Brasil**, no **último exercício**.",
       "Sem faturamento: **R$ 10 a R$ 1.000 por usuário cadastrado**.",
-      "Teto: **R$ 50 milhões por infração**.",
+      "Teto: **R$ 50 milhões por infração** (na redação do inciso II, o limite vem logo depois da hipótese sem faturamento).",
       "Atualização anual pelo **IPCA** (§ 4º)."
      ]
     },

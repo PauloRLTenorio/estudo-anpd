@@ -66,7 +66,7 @@
     {
      "t": "caixa",
      "tipo": "prova",
-     "titulo": "Três palavras: ‘cada acesso’ e ‘vedada autodeclaração’",
+     "titulo": "Duas expressões: ‘cada acesso’ e ‘vedada autodeclaração’",
      "paragrafos": [
       "Quando a questão disser que basta o usuário **marcar que tem mais de 18 anos**, ou que a verificação é feita **uma única vez no cadastro**, desconfie. O art. 9º, § 1º, fala em verificação **a cada acesso** e **proíbe** a autodeclaração."
      ]
@@ -178,7 +178,7 @@
     },
     {
      "t": "p",
-     "texto": "Quem oferta ou **intermedeia a compra e venda** de produtos e serviços proibidos deve implementar verificação de idade **no cadastro**, com **bloqueio por padrão** da aquisição por crianças e adolescentes (sem desbloqueio por autodeclaração), **ou na aquisição**, impedindo a conclusão da operação. Para usuário **não cadastrado**, aplica-se o bloqueio **no momento da compra**."
+     "texto": "Quem oferta ou **intermedeia a compra e venda** de produtos e serviços proibidos **dos incisos I a VII do art. 15, § 1º** (de armas a caixas de recompensa) deve implementar verificação de idade **no cadastro**, com **bloqueio por padrão** da aquisição por crianças e adolescentes (sem desbloqueio por autodeclaração), **ou na aquisição**, impedindo a conclusão da operação. Para usuário **não cadastrado**, aplica-se o bloqueio **no momento da compra**."
     },
     {
      "t": "h3",
@@ -233,7 +233,7 @@
      "cab": [
       "Conceito",
       "O que é",
-      "Grau de confiabilidade"
+      "Confiabilidade (o decreto só fixa o ‘alto’ da verificação)"
      ],
      "linhas": [
       [
@@ -254,7 +254,7 @@
       [
        "**Autodeclaração de idade**",
        "Método limitado à **indicação feita pelo próprio usuário**, sem evidências adicionais.",
-       "**Baixo.** Em muitas hipóteses é **vedada** pela lei."
+       "Sem evidências adicionais, é o método mais frágil (leitura nossa: o decreto não gradua a confiabilidade). Em muitas hipóteses é **vedada** pela lei."
       ]
      ]
     },
